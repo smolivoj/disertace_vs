@@ -11,6 +11,7 @@
 \usepackage{multicol}
 \setlength{\columnsep}{1cm}
 \usepackage{url}
+\usepackage{xurl}
 \inputencoding{utf8}
 \usepackage{hyperref}
 \usepackage[all]{hypcap}
@@ -21,12 +22,6 @@
 \usepackage{csvsimple}
 \usepackage{pdflscape}
 \usepackage{xcolor}
-\newcommand{\doplnit}[1]{%
-  \par\medskip
-  \noindent\textcolor{red}{\textbf{DOPLNIT:} #1}%
-  \par\medskip
-}
-
 \usepackage{lmodern}
 \usepackage{diagbox}
 \usepackage{tikz,colortbl,amsmath}
@@ -80,7 +75,6 @@
 \begin{document}
 
 
-
 \begin{center}
     \section*{CZECH TECHNICAL UNIVERSITY IN PRAGUE}
     \subsection*{Faculty of Mechanical Engineering}
@@ -130,14 +124,14 @@ s využitím pórovitých materiálů\par}
 \pagebreak
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}
-This dissertation investigates the hydraulic and thermal behaviour of porous-material cooling channels intended for high-heat-flux applications in nuclear fusion. The work combines parametric computational fluid dynamics (CFD), experimental characterization of real porous materials, geometry-resolved simulations based on micro-computed tomography and a high-heat-flux proof-of-concept experiment. For controlled substitute geometries, correlations are established between porosity, tortuosity, permeability and the Forchheimer coefficient. Measurements on commercial porous materials demonstrate that samples with similar measured porosity can have different pressure losses. Nominal pore counts do not describe the shape or connectivity of the flow passages. The microCT-based numerical model, validated against hydraulic and thermal measurements, is used to examine the influence of solid thermal conductivity and the thermally active height of the porous matrix. In the comparative high-heat-flux experiment, a plain channel reached critical heat flux at approximately 4~MW/m$^2$, whereas the porous channel remained stable up to the applied limit of 4.7~MW/m$^2$. The absolute critical heat flux of the porous channel was not determined. The dissertation thus identifies both the potential of porous cooling structures and the hydraulic, geometrical and manufacturing limitations that must be considered in their design.
+This dissertation investigates the hydraulic and thermal behaviour of porous-material cooling channels intended for high-heat-flux applications in nuclear fusion. The work combines parametric computational fluid dynamics (CFD), experimental characterization of real porous materials, geometry-resolved simulations based on micro-computed tomography and a high-heat-flux proof-of-concept experiment. For controlled substitute geometries, correlations are established between porosity, tortuosity, permeability and the Forchheimer coefficient. Measurements on commercial porous materials demonstrate that samples with similar measured porosity can have different pressure losses. Nominal pore counts do not describe the shape or connectivity of the flow passages. The microCT-based numerical model, compared with pressure-drop measurements and thermocouple readings, is used to examine the influence of solid thermal conductivity and the temperature-decay distance in the porous matrix. In the comparative high-heat-flux experiment, a plain channel reached critical heat flux at approximately 4~MW/m$^2$, whereas the porous channel remained stable up to the applied limit of 4.7~MW/m$^2$. The absolute critical heat flux of the porous channel was not determined. The dissertation thus identifies both the potential of porous cooling structures and the hydraulic, geometrical and manufacturing limitations that must be considered in their design.
 
 \noindent\textbf{Keywords:} nuclear fusion; high heat flux; porous media; cooling channels; pressure drop; computational fluid dynamics; critical heat flux.
 
 \bigskip
 \section*{Abstrakt}
 \addcontentsline{toc}{section}{Abstrakt}
-Disertační práce se zabývá hydraulickými a tepelnými vlastnostmi chladicích kanálů s porézními materiály pro aplikace s vysokými tepelnými toky v jaderné fúzi. Výzkum propojuje parametrické CFD výpočty, experimentální charakterizaci skutečných porézních materiálů, simulace proudění v geometrii rekonstruované z dat výpočetní mikrotomografie a ověřovací experiment při vysokém tepelném zatížení. Pro idealizované porézní geometrie byly stanoveny vztahy mezi porozitou, tortuozitou, permeabilitou a Forchheimerovým koeficientem. Vzorky s podobnou naměřenou porozitou vykazovaly rozdílné tlakové ztráty. Pro výběr vložky proto samotná porozita ani jmenovitý počet pórů na palec nestačí. Model založený na těchto datech byl validován pomocí hydraulických a tepelných měření a využit k posouzení vlivu tepelné vodivosti pevné fáze a efektivní výšky tepelně aktivní části porézní struktury. Ve srovnávacím experimentu nastala u hladkého kanálu krize varu přibližně při 4~MW/m$^2$, zatímco porézní kanál zůstal stabilní až do dosaženého tepelného toku 4,7~MW/m$^2$. U porézního kanálu nebylo kritického tepelného toku dosaženo. Práce vymezuje přínosy porézního chlazení i hydraulická, geometrická a výrobní omezení, která je nutné zohlednit při návrhu.
+Disertační práce se zabývá hydraulickými a tepelnými vlastnostmi chladicích kanálů s porézními materiály pro aplikace s vysokými tepelnými toky v jaderné fúzi. Výzkum propojuje parametrické CFD výpočty, experimentální charakterizaci skutečných porézních materiálů, simulace proudění v geometrii rekonstruované z dat výpočetní mikrotomografie a ověřovací experiment při vysokém tepelném zatížení. Pro idealizované porézní geometrie byly stanoveny vztahy mezi porozitou, tortuozitou, permeabilitou a Forchheimerovým koeficientem. Vzorky s podobnou naměřenou porozitou vykazovaly rozdílné tlakové ztráty. Pro výběr vložky proto samotná porozita ani jmenovitý počet pórů na palec nestačí. Výpočty byly porovnány s měřením tlakové ztráty a s údaji termočlánků. Z vypočtených teplotních profilů byla stanovena vzdálenost od stěny, na níž teplotní rozdíl mezi pěnou a referenční teplotou vody poklesne o 90~\%. Ve srovnávacím experimentu nastala u hladkého kanálu krize varu přibližně při 4~MW/m$^2$, zatímco porézní kanál zůstal stabilní až do dosaženého tepelného toku 4,7~MW/m$^2$. U porézního kanálu nebylo kritického tepelného toku dosaženo. Práce vymezuje přínosy porézního chlazení i hydraulická, geometrická a výrobní omezení, která je nutné zohlednit při návrhu.
 
 \noindent\textbf{Klíčová slova:} jaderná fúze; vysoký tepelný tok; porézní materiály; chladicí kanály; tlaková ztráta; CFD; krize varu.
 
@@ -173,7 +167,8 @@ WCLL & Water-Cooled Lithium-Lead \\
 WDS & Wavelength-Dispersive Spectroscopy \\
 microCT & Micro-computed tomography \\
 \end{tabular}
-\pagebreak
+
+\clearpage
 
 \part{Introduction}
 
@@ -186,6 +181,8 @@ Porous materials have emerged as one of the promising approaches for enhancing c
 The motivation of this dissertation is to contribute to the development of next-generation cooling technologies for future fusion reactors by improving the understanding of transport phenomena occurring in porous cooling channels. The research combines experimental investigations with advanced numerical simulations in order to establish quantitative relationships between the microstructure of porous materials and their hydraulic and thermal performance. Rather than focusing solely on the evaluation of individual materials, the work aims to provide general design knowledge that may support the development of more efficient plasma-facing cooling concepts operating under extreme heat flux conditions.
 
 To achieve this goal, the dissertation first reviews the current state of nuclear fusion research, existing reactor concepts and present high heat flux cooling technologies. Subsequently, porous materials are experimentally characterized using optical microscopy and image analysis, followed by hydraulic and thermal testing performed on a dedicated experimental facility. The obtained experimental data are then used to validate detailed numerical models, allowing further investigation of the governing transport mechanisms and evaluation of the applicability of porous cooling channels for future fusion reactor components.
+
+\clearpage
 
 \section{Research Objectives}
 
@@ -203,6 +200,7 @@ The principal objective of this dissertation is to characterize the thermohydrau
     \item Formulate recommendations for the design and optimization of porous cooling structures intended for future fusion energy systems.
 \end{itemize}
 
+
 \subsection{Research Hypotheses}
 
 The research presented in this dissertation is based on the assumption that porous materials can represent a viable alternative to conventional cooling concepts for future high heat flux applications. To verify this assumption, the following research hypotheses are formulated:
@@ -217,7 +215,8 @@ The research presented in this dissertation is based on the assumption that poro
 \end{itemize}
 
 The proposed objectives and hypotheses provide the scientific framework for the dissertation and define the direction of the experimental and numerical investigations presented in the following chapters. Their fulfilment is critically evaluated in the concluding chapter, where the scientific contributions of the dissertation and their relevance to the development of advanced fusion cooling technologies are discussed.
-\pagebreak
+
+\clearpage
 
 \part{Literature Review and Theoretical Background}
 The development of commercial fusion reactors represents one of the greatest engineering challenges of the twenty-first century. While the fundamental principles of fusion have been understood for decades, transforming these principles into a reliable source of electricity requires overcoming numerous technological limitations. Among them, the management of extremely high heat loads imposed on plasma-facing components is one of the most critical obstacles. Future fusion power plants must operate continuously under thermal conditions that exceed those encountered in nearly every other engineering application. Consequently, the development of efficient cooling technologies has become an essential prerequisite for the realization of fusion energy.
@@ -234,7 +233,7 @@ Since the research presented in this dissertation investigates porous material b
 \\
 The theoretical part therefore serves as an introduction to the original experimental and numerical investigations presented in the second part of the dissertation, while identifying the limitations of conventional cooling technologies that motivate porous-material-based channels. It identifies the existing limitations of conventional cooling technologies and motivates the development of porous material based cooling channels as a promising solution for future fusion reactors.
 
-\pagebreak
+\clearpage
 
 \section{Nuclear fusion}
 Choosing an energy source involves balancing cost, environmental impact, safety, social acceptance and various other factors. 
@@ -249,6 +248,7 @@ However, the public's negative perception of nuclear energy, mainly due to nucle
 \\
 \\
 Nuclear fusion offers a potential route to large-scale low-carbon energy production. Unlike fission reactors, a deuterium--tritium fusion reactor does not sustain a chain reaction and does not produce spent nuclear fuel of the same type as conventional fission plants. Nevertheless, neutron activation of structural materials and the handling of tritium remain important radiological and engineering challenges. Sustaining fusion reactions requires extreme plasma conditions and large, complex facilities, which makes the transition from experiments to reliable power reactors a substantial technological and economic challenge. In abnormal conditions the plasma rapidly loses the temperature and confinement required for fusion, providing an inherent termination mechanism for the fusion reaction.
+
 
 \subsection{Principle of nuclear fusion}
 
@@ -282,6 +282,7 @@ Among practically relevant fuel cycles, the D--T reaction reaches useful reactiv
 where D and T denote deuterium and tritium, respectively, ${}^{4}\mathrm{He}$ is the alpha particle and $\mathrm{n}$ is the neutron. The kinetic energies carried by the reaction products are shown in parentheses.
 \end{samepage}
 
+\clearpage
 
 \subsection{Magnetic confinement - Tokamak design}
 The tokamak is characterized by its axisymmetric toroidal geometry, which makes it considerably simpler to design and manufacture than a stellarator.
@@ -308,13 +309,12 @@ The axisymmetric configuration significantly simplifies both manufacturing and m
 Toroidal field coils are identical and can be manufactured repeatedly with relatively tight tolerances, while the vacuum vessel also follows a rotationally symmetric geometry.
 This simplicity was one of the main reasons why tokamaks became the dominant concept in magnetic confinement research throughout the second half of the twentieth century.
 Experimental facilities such as JET demonstrated fusion-relevant plasma performance, and the same design philosophy has been adopted for ITER and the European DEMO reactor.
-\\
-\\
-Despite these advantages, tokamaks require sophisticated active control systems to maintain plasma equilibrium throughout the discharge.
-Feedback control of plasma current, vertical stability, and plasma position is essential for safe operation, particularly in large, high-performance devices.
-Consequently, advances in diagnostics, control algorithms, and power electronics have become an integral part of modern tokamak engineering.
+
+\clearpage
 
 \subsection{Magnetic confinement - Stellarator design}
+Despite the engineering advantages of axisymmetry, tokamaks require active control of plasma current and vertical position throughout a discharge. Stellarators address this constraint through the geometry of the external magnetic field.
+
 The stellarator is the second principal concept for magnetic confinement fusion. In contrast to the axisymmetric tokamak, the stellarator produces the required rotational transform predominantly by three-dimensional external coils and therefore does not require a large transformer-driven plasma current for steady-state confinement. This is its principal physical advantage for continuous operation, but it leads to substantially more complex magnetic and mechanical geometry.
 
 The stellarator concept was introduced by Lyman Spitzer in the early 1950s within Project Matterhorn; early devices used a figure-eight geometry to obtain rotational transform. Subsequent concepts, including classical stellarators, torsatrons and heliotrons, replaced this geometry with combinations of toroidal, helical and vertical-field coils. Figure~\ref{fig:prvni_stell} shows an early stellarator concept and Figure~\ref{fig:dva_stell} illustrates representative coil arrangements \cite{spitzer_paw_2024,kniha_2018}.
@@ -363,9 +363,8 @@ An overview of aspect ratios and volumes of plasma in few selected fusion device
 \end{equation}
 
 
-\begin{center}
-  \begin{table}[ht!]
-    \centering
+\begin{table}[H]
+  \centering
   \begin{tabular}{|l|c|c|c|c|}
   \hline
    & JET & LHD & W7-X & ITER \\
@@ -382,10 +381,6 @@ An overview of aspect ratios and volumes of plasma in few selected fusion device
   \caption{An overview of fusion device parameters.}
   \label{table:aspect_ratio}
 \end{table}
-
-\end{center}
-
-\pagebreak
 
 \noindent It is important to note the large helical coils shown in Figure \ref{fig:dva_stell} in both cases of the classical stellarator and Torsatron/Heliotron, those coils can be substituted by a set of modular coils.
 Modular coils allow more flexibility and replaceability, a very crucial aspect considering the strict manufacturing and assembly tolerances of coils and the strong forces occurring during the operation.
@@ -446,8 +441,8 @@ The elementary quantities are: major radius $R$, minor radius $a$, aspect ratio 
 \label{fig:ruzne_tvary_vrstev}
 \end{figure}
 
+\clearpage
 
-\pagebreak
 \subsection{Public research}
 The development of magnetic confinement fusion has been driven predominantly by publicly funded international research programs over the past several decades.
 Experimental facilities have provided the scientific and engineering basis for future fusion power plants by investigating plasma confinement, plasma-facing materials, heating systems and power exhaust technologies.
@@ -539,7 +534,6 @@ The goal of the project is to build a unique experimental device capable of supp
 The design and construction of the COMPASS-U tokamak involve broad participation from European and international partners, with operations expected to begin in 2030.
 
 
-
 \begin{figure}[h]
   \includegraphics[width=8cm]{compass_u.png}
   \centering
@@ -552,8 +546,8 @@ The device offers a highly flexible magnetic configuration, allowing operation i
 A key feature of the machine is its closed, reactor-relevant divertor, designed to achieve high neutral compression and high plasma density, enabling experimental studies of detached plasma operation under conditions approaching those expected in ITER and DEMO.
 The facility will also serve as a European test bed for advanced plasma-facing components, including liquid metal divertor concepts, while providing an experimental platform for investigations of edge plasma physics, advanced confinement regimes such as QH-mode, I-mode and negative triangularity plasmas, as well as disruption physics and power exhaust relevant for future fusion power plants.
 
+\clearpage
 
-\pagebreak
 \subsection{Commercial fusion research}
 Commercial fusion development has accelerated rapidly during the last decade. Companies pursue both tokamak and stellarator concepts, often combining compact reactor geometries with high-temperature superconducting magnets and shorter engineering development cycles than publicly funded programmes. The following examples illustrate engineering approaches that are particularly relevant to the development of future high-heat-flux components and reactor technologies.
 
@@ -572,7 +566,13 @@ The company's experimental program has progressed through several prototype devi
 The ST40 tokamak achieved plasma temperatures above 100 million degrees Celsius, demonstrating that compact spherical tokamaks can reach reactor-relevant temperature conditions. In 2026, Tokamak Energy continued operating ST40 as a fusion-technology platform while completing a 14-month campaign on its Demo4 HTS magnet system; the company reported a peak field of 13.7~T and used the programme to validate integrated HTS technology for fusion applications \cite{TokamakEnergy2026}. Current research is focused on integrating high-field superconducting magnets with advanced plasma control systems and on demonstrating long-pulse operation required for future power plants.
 Unlike publicly funded research programmes centred on ITER and DEMO, Tokamak Energy follows a commercial development strategy with shorter design cycles and rapid prototyping. The long-term objective is to translate the compact spherical-tokamak and HTS-magnet technology into a pilot fusion power-plant concept. Besides fusion energy, the company is also developing high-temperature superconducting magnet technology for applications outside the fusion sector, including medical imaging, particle accelerators and industrial systems. Consequently, the commercialization of HTS technology represents an important intermediate milestone independent of the successful realization of a commercial fusion reactor.
 
-\pagebreak
+\subsubsection{Tokamak: Energy Singularity and HH70}
+Energy Singularity built Honghuang70 (HH70) in Shanghai to test whether a complete tokamak magnet system could be made with high-temperature superconductors. Its 26 superconducting magnets generate the fields required to confine and shape the plasma and drive the plasma current \cite{HH70first,HH70design}.
+
+The commissioning campaign tested the magnets as an assembled system. HH70 produced its first plasma in June 2024. The reported initial configuration had a major radius of 0.75~m and a toroidal field of 0.6~T \cite{HH70first}.
+
+For the engineering comparison here, the relevant result is the operation of the superconducting coil system during a plasma discharge. That milestone establishes the conditions for confinement experiments; it provides no measurement of the heat flux that a divertor could sustain in a power plant.
+
 \subsubsection{Tokamak: Commonwealth Fusion Systems and SPARC}
 Commonwealth Fusion Systems (CFS), founded as a spin-out from the Massachusetts Institute of Technology, is constructing the SPARC compact high-field tokamak in Devens, Massachusetts. SPARC uses high-temperature superconducting REBCO magnets and is intended to demonstrate a burning plasma with a fusion gain above unity. As of 2026, construction and subsystem commissioning are proceeding in parallel; CFS reported the machine to be almost 80~\% complete, with production toroidal-field magnets being installed and major support systems entering operation \cite{CFS2026SPARC}. SPARC is a demonstration device rather than a power plant; its results are intended to provide the physics and engineering basis for the subsequent ARC power-plant programme.
 
@@ -595,9 +595,12 @@ From this point of view, the economical sustainability of Renaissance Fusion in 
 To date, the company has also published 6 articles in peer-reviewed journals describing the developed technologies \cite{Fam2024}.
 
 \subsubsection{Stellarator: Proxima Fusion and Alpha}
-Proxima Fusion is a commercial stellarator company spun out of the Max Planck Institute for Plasma Physics (IPP). Its development programme builds directly on the optimized-stellarator knowledge established by Wendelstein~7-X. In February 2026, Proxima Fusion, IPP, the Free State of Bavaria and RWE announced a framework for the construction of the \textit{Alpha} demonstration stellarator in Garching, with IPP providing the scientific leadership \cite{IPPProximaAlpha2026}. Alpha is intended as a net-energy-gain demonstrator and as an engineering step towards the proposed \textit{Stellaris} commercial stellarator power plant.
+Proxima Fusion is a commercial stellarator company spun out of the Max Planck Institute for Plasma Physics (IPP). Its development programme builds directly on the optimized-stellarator knowledge established by Wendelstein~7-X. In February 2026, Proxima Fusion, IPP, the Free State of Bavaria and RWE announced a framework for the construction of the \textit{Alpha} demonstration stellarator in Garching, with IPP providing the scientific leadership \cite{IPPProximaAlpha2026}. Alpha is intended to test net fusion energy gain in a stellarator. IPP is to lead the plasma-physics programme; this places the demonstration experiment alongside the institute's research facilities in Garching.
 
-\pagebreak
+The proposed power plant, \textit{Stellaris}, has a separate site and purpose. The partners identify the site of the former Gundremmingen nuclear power plant as the intended location. The existing power-plant infrastructure is relevant to grid connection and industrial development. The agreement sets out cooperation on siting, permitting and financing; these steps precede a decision to build \cite{IPPProximaAlpha2026,ProximaSites2026}.
+
+\clearpage
+
 \section{Power exhaust in nuclear fusion devices}
 Nuclear fusion devices are experiencing heat loads that are very rarely found in any other engineering field.
 One engineering case with a comparable heat load is the heat load on rocket shields during the re-entry to the Earth atmosphere \cite{Park2021}.
@@ -609,6 +612,7 @@ In general, high heat fluxes can be divided in three categories based on their m
   \item EHF – \textbf{Extreme heat flux} > 100~MW/m$^2$
 
 \end{itemize}
+
 
 \subsection{ITER and DEMO}
 ITER and DEMO illustrate two different stages of fusion technology: ITER is an experimental burning-plasma device, whereas DEMO is intended to demonstrate electricity production and a substantially more reactor-like duty cycle. For the present dissertation, the relevant issue is the local thermal load imposed on plasma-facing and nearby in-vessel components rather than the complete plant heat-transport and power-conversion architecture.
@@ -665,6 +669,8 @@ Figure~\ref{fig:mapatoku4} summarizes representative magnitudes and time scales 
 \end{figure}
 
 The ITER and DEMO cooling systems contain separate circuits for the first wall/blanket, divertor and vacuum vessel because these components operate under different thermal, hydraulic and nuclear-heating conditions. The detailed Primary Heat Transfer System (PHTS), Energy Storage System (ESS) and power-conversion architecture are outside the scope of this thesis; the following chapters therefore focus on the local cooling-channel geometries that ultimately determine the achievable surface heat flux.
+
+\clearpage
 
 \subsection{Wendelstein-7x heat load analysis}
 The actively cooled in-vessel components of Wendelstein~7-X provide a useful lower-heat-flux reference case for comparison with reactor-scale plasma-facing components.
@@ -821,11 +827,12 @@ This mechanical stress can lead to damage of the NBI targeted tile in a short pe
 However, the joints between these materials often present structural limitations that fall short of the thermal constraints (melting point).
 Plasma-facing materials can also be protected by deposited refractory-metal coatings, particularly tungsten, to reduce erosion of the underlying substrate and limit the release of impurities into the plasma \cite{Dublin_bety}.
 
+\clearpage
 
-\pagebreak
 \section{Cooling channel geometries applied in nuclear fusion}
 This chapter reviews water-cooled channel geometries used for plasma-facing components (PFCs) in fusion devices. Blanket design and tritium-breeding concepts are outside the scope of the present work; only the local heat-removal geometry between the plasma-facing surface and coolant is considered.
 The two primary geometries, also used in the design of the ITER tokamak, are the swirl tube for divertor target cooling and the hypervapotron for cooling the first wall modules \cite{Baxi}.
+
 
 \subsection{Swirl tube}
 The swirl tube is defined by a twisted tape installed inside the cooling pipe.
@@ -858,9 +865,8 @@ The study involves numerical simulations examining the effects of twisted tape i
 \noindent A recent article by Xiangyu Li presents an experimental and computational study investigating the critical heat flux (CHF) in cooling systems under high-pressure conditions. Using an electron beam to simulate plasma thermal loads, the experiment was conducted with varying flow rates and subcooling levels, with CHF values measured using acoustic methods. CFD simulations were also carried out using ANSYS FLUENT to validate these findings. 
 The results show that the dilution rates significantly impact CHF, with lower mass flow rates reducing CHF values. The study also found that subcooling does not linearly affect CHF; higher subcooling increases CHF, while lower subcooling leads to more effective heat transfer due to wider subcooled boiling areas. The simulation results deviated up to 32~\% from experimental data, but the overall accuracy was within acceptable limits \cite{Li2022}.
 
+\clearpage
 
-
-\pagebreak
 \subsection{Hypervapotron}
 Subcooled boiling represents an important physical phenomenon for high heat flux cooling. 
 It occurs when the liquid near the heated surface reaches boiling, while the temperature of the main body of the liquid remains below the boiling point (saturation temperature, $T_{\mathrm{sat}}$). As a result, vapor bubbles form but collapse back into liquid before reaching the surface. In the case of a flowing liquid, these vapor bubbles collapse within the main liquid stream, enhancing the overall heat transfer from the hot surface to the cooling liquid. Subcooled boiling provides higher heat flux for a given temperature difference compared to single-phase convection \cite{Lim2021}.
@@ -888,6 +894,8 @@ The term "vapotron" refers to a finned water-cooled channel in which the geometr
 Figure \ref{fig:hypervapotron2} illustrates the most common type of hypervapotron geometry, showing the flow between the fins. These fins can take various shapes—rectangular, triangular, sinusoidal, or others—but are always perpendicular to the liquid flow. Although some experiments have explored angled fins, perpendicular fins remain the primary focus of research and development.
 The shown geometry corresponds to the hypervapotrons used in the JET tokamak at Culham, as well as the ITER tokamak. In JET, hypervapotrons serve as beam-stopping elements in both the Neutral Beam Injectors and the Neutral Beam Test Bed. These cooling channels are typically made from CuCrZr alloy.
 Figure \ref{fig:hypervapotron1} shows how the hypervapotron is integrated in the ITER first wall design.
+
+\clearpage
 
 \subsection{Alternative solutions}
 As the hypervapotron and the swirl tube are already tested technology with known limits, several advanced techniques have been developed to improve heat transfer and increase the critical heat flux limit.
@@ -917,12 +925,15 @@ Heat pipes, which are passive heat exchangers, offer another effective solution.
 \\
 \\
 \noindent Each of these alternatives seeks to increase the usable heat-transfer area or to intensify coolant mixing. The same design principle is used in highly structured internal cooling channels, including the STEAM/GyroSTEAM concept investigated in related work. Porous structures extend this approach to a three-dimensional interconnected network and are therefore treated separately in Section~\ref{sec:porous_channels}. Related architected structures, including gyroids and other triply periodic minimal surfaces, are also being investigated for high-performance cooling \cite{Saghir2024}.
-\pagebreak
+
+\clearpage
+
 \section{Critical heat flux}
 The critical heat flux (CHF) represents the maximum heat flux that a coolant can absorb from a surface before a drastic reduction in heat transfer efficiency occurs \cite{Ciric}. 
 Beyond this threshold, the coolant transitions from a boiling regime to a vapor-dominant regime, leading to a significant rise in surface temperature and potential overheating. 
 This phenomenon is primarily due to the formation of a vapor layer on the surface, which acts as an insulating barrier, impeding effective heat transfer. In fusion reactors, where extreme thermal loads are common, accurately predicting and managing CHF is vital to prevent overheating of structural components and ensure operational safety. 
 Research in this area often employs advanced experimental techniques and computational models to characterize CHF limits and develop cooling strategies that enhance reactor performance and reliability.
+
 
 \subsection{Nukiyama curve}
 
@@ -941,12 +952,15 @@ The curve provides insights into boiling heat transfer mechanisms and guides the
   \label{fig:nuk}
 \end{figure}
 
-\pagebreak
+\clearpage
+
 \section{Porous material based cooling channels}
 \label{sec:porous_channels}
 Porous material-based cooling channels have emerged as an alternative solution for managing thermal loads in various high-performance applications. 
 These channels leverage the unique properties of porous materials, such as high surface area, enhanced fluid mixing, and the capillary effect, to optimize heat transfer and fluid flow. 
 By carefully selecting and designing porous material cooling channels, high cooling efficiency and increased critical heat flux can be achieved.
+
+
 \subsection{An overview of previously conducted research}
 
 \begin{table}[ht!]
@@ -1084,8 +1098,9 @@ PPI is another critical parameter that defines the pore size and distribution wi
 Solid materials used in the porous structures also vary, with common choices including aluminum (Al), copper (Cu), and carbon (C). Studies like those by Gong \cite{Gong2018} and Hunt \cite{Hunt1988} demonstrate the use of copper and carbon, respectively, due to their high thermal conductivity, which enhances heat transfer. Other materials like nickel (Ni), silicon (Si), and composites have also been explored to cater to specific cooling requirements.
 Some studies have extended the investigation to two-phase flow systems, where the fluid undergoes a phase change during the cooling process. This can significantly enhance the heat transfer due to latent heat but also complicates the system due to the dynamics of phase change. Kisitu \cite{Kisitu2022} and Kibushi \cite{Kibushi2021} are examples of studies that have delved into two-phase flow systems, highlighting both the potential benefits and challenges of implementing such systems in porous media.
 
+A comparison between two boiling experiments requires the inlet subcooling and the flow rate as well as the applied heat flux. The area used to convert heating power into heat flux must also be specified: a value based on the heated footprint cannot be compared directly with a value based on the internal surface of the foam. Finally, a run stopped at the heater power limit gives a lower bound on CHF. A reference channel tested in the same loop provides a more direct comparison, as illustrated in Chapter~12.
 
-\pagebreak
+\clearpage
 
 \subsection{Properties of porous materials}
 An overview of the elementary properties and terminology of porous material research is provided.
@@ -1159,7 +1174,8 @@ Figure \ref{fig:tort} represents the mentioned values in a 2D plot.
 Tortuosity is a critical factor in determining the transport properties of porous materials, such as diffusivity, permeability, and conductivity. A higher tortuosity implies more resistance to fluid flow and slower diffusion rates, as the fluid must navigate more complex paths. 
 This parameter is also affecting the pressure drop in flow through porous material. 
 
-\pagebreak
+\clearpage
+
 \subsection{Porous materials manufacturing process}
 While metallic foam production methods have existed since the 1950s, their practical use was historically limited due to high production costs and challenging processing factors. However, technological breakthroughs in the 1990s, particularly from Japan's Shinko Wire, led to innovations that significantly improved production efficiency and broadened commercial applications. 
 The production of metallic foams now relies on advanced manufacturing techniques, where the process is tailored based on the desired pore structure. Open-cell porous structures are typically produced using solid-state or powder metallurgy methods, while closed-cell foams are created through liquid or melt-based methods. 
@@ -1325,7 +1341,8 @@ The technique diagram is shown in Figure \ref{fig:vyroba_7}
   \label{fig:vyroba_8}
 \end{figure}
 
-\pagebreak
+\clearpage
+
 \section{Numerical simulation of flow through porous materials}
 For the viscous behavior, there are several different approaches to numerically solve the porous medium domain.
 Three main ways are introduced: simulating the porous zone as a region with additional terms in the momentum equation, modelling a substitute geometry to recreate the viscous and thermal behavior of porous material and the most challenging way - scanning the porous material structure to get a precise digital geometry copy for FEA analysis.
@@ -1336,6 +1353,7 @@ An overview of previous research shown in Table \ref{table:prehled_pen} shows th
 Complex fluid behavior such as the capillary effect of boiling in porous structure are on the edge of the present CFD software abilities.
 A study by K.S. Bibin was published in 2022 on the topic of boiling in porous structure, simulated in OPENFoam on a simplified geometry case \cite{Bibin2022}. 
 A more recent article published in 2024 by Y. Kang describes the pool boiling in porous copper structure, a simplified structure of the porous microchannels was modelled in ANSYS Fluent, representing one of the few numerical two phase studies \cite{Kang2024}.
+
 
 \subsection{Darcy–Forchheimer equation}
 Darcy-Forchheimer equation (Eq. \ref{eq:DF}) describes the pressure drop of porous media as a term in the momentum equation.
@@ -1374,6 +1392,7 @@ Forchheimer coefficient \cite{Yang2021}\cite{Calmidi}:
     \label{eq:DF3}
 \end{equation}
 
+\clearpage
 
 \subsection{Substitute geometry}
 
@@ -1417,6 +1436,8 @@ The simplified RUC model successfully predicts pressure drops across metallic fo
 The results of the model were validated against experimental data from metallic foam samples of various porosities and cell sizes. The method shows that it can accurately predict pressure gradients without the necessity for prior knowledge of the specific flow behavior of the porous medium, making it highly adaptable and reliable for real-world applications.
 In conclusion, the method of simplifying porous structures into substitute geometries offers a robust and efficient way to predict fluid behavior in highly porous materials. It simplifies the complexity of real-world structures while maintaining a high level of accuracy.
 
+\clearpage
+
 \subsection{Microstructure scanned by microtomography}
 The complex method of CFD modeling in 3D-scanned porous materials is described on the example of microtomography ($\mu T$).
 The study "Microtomography-based CFD Analysis of Transport in Open-Cell Aluminum Metal Foams" by Paola Ranut et al. (2014) focuses on the CFD analysis of transport properties in open-cell aluminum foams \cite{Ranut2014}.
@@ -1454,8 +1475,7 @@ The results validate the use of µ-CT coupled with CFD for accurately simulating
   \caption{Visualization of the resulting velocity contours inside the 30 PPI foam \cite{Ranut2014}.}
 \end{figure}
 
-
-\pagebreak
+\clearpage
 
 \part{Numerical and Experimental Investigation}
 This part presents the original research carried out within the framework of the doctoral project. The work combines numerical simulations and experimental measurements to investigate the hydraulic and thermal behaviour of porous-material-based cooling channels intended for high-heat-flux applications in magnetic-confinement fusion devices.
@@ -1464,9 +1484,11 @@ The research is arranged in the same order as the underlying methodology. Chapte
 
 This sequence separates preliminary method development from the main porous-channel investigation and follows the logic numerical model $\rightarrow$ experimental validation $\rightarrow$ realistic geometry $\rightarrow$ high-heat-flux demonstration.
 
-\pagebreak
+\clearpage
+
 \section{Basic Research}
 The preliminary work performed before the main porous-channel programme established two methods used later in the dissertation. First, numerical modelling of a hypervapotron was used to assess the treatment of subcooled boiling under fusion-relevant high heat fluxes. Second, a dedicated induction-heated experiment was used to reproduce the characteristic boiling regimes represented by the Nukiyama curve through the Leidenfrost effect. These studies are summarized here because they provide methodological background for the subsequent porous-channel research.
+
 
 \subsection{Numerical research of the hypervapotron}
 Subcooled boiling represents a challenging task for both experimental and numerical studies.
@@ -1502,7 +1524,7 @@ The latest calculation performed in ANSYS Fluent 23.1 successfully simulated how
   \label{fig:hypervapotron4}
 \end{figure}
 
-\pagebreak
+\clearpage
 
 \subsection{Experimental research of the Nukiyama curve}
 
@@ -1541,7 +1563,7 @@ Those simplifications can be implemented, since the overall shape of the resulti
 Thanks to the induction heating source, the surface wall temperature was measured up to 390~$^\circ$C.
 All characteristic regions of the boiling curve are observable in the measured data. The local maximum occurs at a wall superheat of approximately 30~$^\circ$C. After the transition toward film boiling, the heat flux decreases and subsequently rises again for temperatures above the Leidenfrost point, which was observed at approximately 120~$^\circ$C. The individual points are retained because the purpose of this experiment was to identify the boiling regimes and their transition temperatures rather than to derive a new empirical boiling correlation.
 
-\pagebreak
+\clearpage
 
 \section{The use of substitute geometries and accuracy of CFD}
 To evaluate the ability of CFD to predict the pressure drop in microstructure porous materials, a numerical study was conducted using ANSYS Fluent 2023.1.
@@ -1549,6 +1571,7 @@ The workflow of this study was to build a parametric model of periodic microstru
 Selected geometry parameters were porosity and tortuosity, which are the most significant parameters affecting the viscous behavior of porous materials.
 The goal of the validated numerical model is to evaluate the relation between tortuosity, porosity and pressure drop coefficients (permeability and Forchheimer coefficient) in the porous zone and to provide a tool for the design of high heat flux cooling channels based on porous materials.
 A high resolution 3D printing was used to create the physical samples of the porous microstructure, which were then tested in the TEALC experimental loop to validate the numerical model.
+
 
 \subsection{Parameter 1 - Porosity}
 Porosity was previously defined as the ratio of the volume of voids to the total volume of the porous material, expressed by Equation~\eqref{eq:void-fraction}.
@@ -1561,6 +1584,8 @@ Figure \ref{fig:grid_cfd_2} shows the $8\times8\times8$~mm sample of the porous 
   \label{fig:grid_cfd_2}
 \end{figure}
 
+\clearpage
+
 \subsection{Parameter 2 - Tortuosity}
 Figure \ref{fig:grid_cfd_3} shows the $8\times8\times8$~mm sample of the porous microstructure with a variable tortuosity ranging from 1.0 up to 2.0, which was used for the CFD analysis.
 The tortuosity parameter was defined as the ratio of the actual flow path length to the straight-line distance between the inlet and outlet of the porous zone, expressed by Equation~\eqref{eq:path-tortuosity} and illustrated in Figure~\ref{fig:tort}.
@@ -1571,8 +1596,8 @@ The tortuosity parameter was defined as the ratio of the actual flow path length
   \label{fig:grid_cfd_3}
 \end{figure}
 
+\clearpage
 
-\pagebreak
 \subsection{Investigated geometries}
 Table~\ref{tab:porosity_tortuosity_samples} provides an overview of the sample geometries used in the CFD analysis, which were designed with varying porosity and tortuosity values.
 Total number of samples is 35, with 5 different tortuosity values and 7 different porosity values.
@@ -1595,6 +1620,8 @@ Tortuosity & \multicolumn{7}{c}{Porosity $\Phi$} \\
 \caption{Overview of sample geometries with different porosity and tortuosity values.}
 \label{tab:porosity_tortuosity_samples}
 \end{table}
+
+\clearpage
 
 \subsection{CFD analysis setup}
 Figure \ref{fig:grid_cfd_setup} shows the CFD analysis setup. The 40 mm porous sample is inserted into a $16\times24$~mm channel, with a 100 mm inlet and outlet length to ensure fully developed flow conditions.
@@ -1624,9 +1651,8 @@ Gravity was enabled throughout all simulations and oriented perpendicular to the
 No-slip boundary conditions were applied to all solid walls, including both the channel walls and the surfaces of the porous structure. Since the SST $k$--$\omega$ model provides an integrated near-wall treatment, no additional wall functions or modified near-wall models were required. The near-wall mesh resolution was therefore selected to satisfy the requirements of the turbulence model during the subsequent mesh independence study.
 Each simulation was continued until both the residuals of all governing equations and the monitored pressure drop reached stable values. In addition to the residual history, the convergence of the pressure loss across the porous sample was used as the principal engineering criterion, since it represents the primary quantity evaluated in this study.
 
+\clearpage
 
-
-\newpage
 \subsection{Mesh sensitivity analysis}
 A mesh sensitivity analysis was performed to evaluate the impact of mesh refinement on the simulation results. 
 The flow patterns inside the porous structure are complex, and the mesh needs to be sufficiently refined to capture the flow behavior accurately.
@@ -1689,7 +1715,8 @@ This mesh refinement level was selected for the subsequent CFD analysis.
   \label{fig:grid_mesh_vybrana_sit_a}
 \end{figure}
 
-\pagebreak
+\clearpage
+
 \subsection{The selected mesh for the CFD analysis}
 Figures \ref{fig:grid_mesh_vybrana_a22} and \ref{fig:grid_mesh_vybrana_a33} show the selected mesh for the CFD analysis.
 The selected mesh settings results in mesh size of 2M cells (considering variant De).
@@ -1710,8 +1737,8 @@ The mesh consist of polyhedra type cells and prismatic cells in the inflation la
   \label{fig:grid_mesh_vybrana_a33}
 \end{figure}
 
+\clearpage
 
-\pagebreak
 \subsection{Solution}
 During the solution process, the convergence of the residuals was monitored to ensure that the numerical solution reached a stable state.
 The porous samples were simulated under various inlet velocity conditions, because both the linear and quadratic terms in the momentum equation are being examined in this study.
@@ -1734,7 +1761,8 @@ Based on this analysis, 100 iterations were selected for solution of all geometr
   \label{fig:grid_mesh_vybrana_a55}
 \end{figure}
 
-\pagebreak
+\clearpage
+
 \subsection{Results}
 Figure \ref{fig:grid_mesh_vybrana_a66} shows the pressure distribution in the porous zone for the De variant.
 Major part of the pressure drop occurs in the porous zone, where the flow is obstructed by the solid struts of the microstructure.
@@ -1781,7 +1809,8 @@ Both the pressure drop and velocity profile show a periodic behavior, indicating
 
 The pressure profile shown in Figure~\ref{fig:grid_mesh_vybrana_a99} demonstrates that the pressure decreases almost exclusively within the porous region, whereas the inlet and outlet sections exhibit only negligible pressure gradients. This behaviour confirms that the selected channel length is sufficient to eliminate the influence of the boundary conditions on the evaluated pressure loss. Similarly, the velocity profile presented in Figure~\ref{fig:grid_mesh_vybrana_a100} exhibits periodic oscillations corresponding to the repeated unit-cell geometry of the porous structure. The alternating acceleration and deceleration of the flow results from the continuous contraction and expansion of the flow passages between neighbouring solid ligaments. Since the amplitude and periodicity of these oscillations remain nearly constant throughout the porous region, the flow can be considered fully developed. Consequently, the chosen computational domain is sufficiently large to accurately represent the hydraulic behaviour of the periodic porous structure while avoiding unnecessary computational cost associated with a larger numerical model.
 
-\newpage
+\clearpage
+
 \subsection{Validation of the numerical model}
 The numerical model was validated by comparing the CFD simulation results with experimental data obtained from the TEALC experimental loop.
 Figure~\ref{fig:grid_mesh_vybrana_a1002} shows the two reference samples, Ba and Da. Both were manufactured by high-resolution 3D printing and measured $40\times40\times15$~mm.
@@ -1804,7 +1833,8 @@ Figure~\ref{fig:grid_mesh_vybrana_a1001} compares the measured and calculated pr
 
 The comparison between the experimental measurements and the CFD predictions demonstrates a very good agreement over the entire investigated velocity range. For both samples, the majority of the predicted pressure drops are within approximately 10~\% of the experimental values, while the maximum deviations are generally within 10–15~\% at higher flow velocities. The CFD model successfully reproduces both the overall trend and the nonlinear increase in pressure drop with increasing inlet velocity. Considering the inherent uncertainties associated with both numerical simulations and experimental measurements, the observed agreement is considered satisfactory, and the CFD model can therefore be regarded as validated for the investigated flow conditions.
 
-\newpage
+\clearpage
+
 \subsection{Parametric study results - pressure drop characteristics}
 The parametric study results show the relationship between porosity, tortuosity, and pressure drop. The goal is to evaluate the influence of these parameters on the pressure drop in the porous zone and to create a predictive equation.
 
@@ -1847,7 +1877,8 @@ For each tortuosity level, the calculated pressure drop values are shown as disc
 \end{figure}
 
 This chapter presents the results of numerical study for Tortuosity = 1 and Tortuosity = 2, which are the two extreme cases of the investigated range. The intermediate tortuosity levels exhibit similar trends, with the pressure drop characteristics falling between the two presented cases. A complete overview of the pressure drop characteristics for all investigated tortuosity levels is provided in Appendix~\ref{app:substitute-results}.
-\pagebreak
+
+\clearpage
 
 \subsection{Parametric study results -- permeability and Forchheimer coefficient}
 \label{sec:parametric_study_results}
@@ -2461,9 +2492,10 @@ conclusion that optical microstructural parameters can be used to provide a
 useful preliminary estimate of permeability and the Forchheimer coefficient
 before a porous material is tested hydraulically.
 
+\clearpage
 
-\newpage
 \section{The experimental measurements of porous samples}
+
 
 \subsection{Experimental facility TEALC}
 The Thermohydraulic Experiment for Advanced Liquid Cooling (TEALC) facility was designed and built within the present doctoral work to characterize the hydraulic and thermal behaviour of water-cooled test sections under controlled boundary conditions. The modular test section accepts samples up to 300~mm in length and enables pressure-drop and temperature measurements over a range of coolant flow rates.
@@ -2502,21 +2534,9 @@ The principal operating parameters used in this work are summarized in Table~\re
   \label{tab:tealc_parameters}
 \end{table}
 
-\subsubsection{Heat source and induction-heating methodology}
-The high-heat-flux experiments associated with the doctoral work use electromagnetic induction as the external heat source. The method was selected because it provides contactless heating, allows thermocouples to be installed directly in the test specimen and can deliver a controllable load for repeated laboratory tests. Its main limitation is that the deposited power depends strongly on the electrical and magnetic properties of the heated material and is therefore not intrinsically uniform.
-
-The induction-heating methodology was developed through coupled electromagnetic and thermal-flow simulations and subsequent experimental validation. Because CuCrZr couples only weakly to the induction field, ferromagnetic steel sheets were added to the heated body to increase power deposition. The numerical workflow used ANSYS Maxwell to calculate electromagnetic losses and transferred the resulting volumetric heat source to the thermal/CFD model. Temperatures measured inside the specimen were then used to verify the predicted thermal response \mycite{S2023}. Figure~\ref{fig:indukce} summarizes the developed numerical and experimental workflow.
-
-\begin{figure}[ht!]
-  \centering
-  \includegraphics[width=13cm]{schema_indukce.jpg}
-  \caption{Numerical and experimental induction-heating methodology developed for high-heat-flux testing \mycite{S2023}.}
-  \label{fig:indukce}
-\end{figure}
-
-The same induction-heating principle was subsequently used for the porous-copper proof-of-concept experiment described in Chapter~12 \mycite{Smolk2024}.
-
 The experimental setup is designed to evaluate the hydraulic performance of various porous material samples. The setup consists of the TEALC experimental loop, through which water is circulated under controlled flow conditions. To obtain a comprehensive dataset, a wide range of porous samples with different materials and pore structures was collected and tested. Since the primary objective of this work is to investigate the hydraulic behaviour of porous media, heat transfer was not considered. Consequently, samples made of metallic, ceramic, and polymeric materials could be examined under identical hydraulic conditions. Instead, particular emphasis was placed on optical microscopy and microstructural characterization to establish the relationship between pore morphology and the measured hydraulic performance.
+
+\clearpage
 
 \subsection{Material sample analysis - porous structures}
 This chapter introduces the porous foam samples investigated in this study and the experimental methodology used for their characterization. Optical microscopy was performed to examine the pore morphology, and the resulting images were used to evaluate the pore size distribution based on the equivalent circular diameter. The measurement procedure and image analysis methodology are described first, followed by an overview of the investigated samples together with their main parameters. Finally, representative optical micrographs of each sample are presented and discussed.
@@ -2723,7 +2743,8 @@ The optical micrographs also reveal clear differences between the metallic and c
 \label{fig:sadavzorku3}
 \end{figure}
 
-\newpage
+\clearpage
+
 \subsection{Experimental results}
 
 The following section presents the hydraulic performance of the investigated porous material samples obtained using the experimental facility described in the previous chapter. Pressure drop measurements were performed over a wide range of mass flow rates in order to quantify the flow resistance of each material and to evaluate the influence of pore morphology and material structure on hydraulic behaviour. The experimental results are first presented individually for each sample group, allowing direct comparison of materials with similar manufacturing characteristics. Subsequently, the measured data are analysed using the Darcy--Forchheimer approach to determine the permeability and inertial resistance coefficients, which are later compared with the numerical predictions and existing correlations reported in the literature.
@@ -2744,6 +2765,8 @@ The measured pressure drop as a function of a flow velocity for the investigated
   \caption{Pressure drop across the porous zone for the sample set B.}
   \label{fig:foam_results_B}
 \end{figure}
+
+\clearpage
 
 \subsection{Processing and evaluation of the hydraulic measurements}
 \label{sec:hydraulic_data_processing}
@@ -2843,6 +2866,8 @@ where \(\Delta p_i\) is the measured pressure drop, \(\Delta p_{i,\mathrm{fit}}\
 
 The experimental points in the pressure-drop plots were supplemented by vertical error bars corresponding to an estimated relative pressure-drop uncertainty of \(\pm 10\,\%\). These error bars were introduced to illustrate the assumed measurement uncertainty and the expected scatter of the experimental data. They should therefore be interpreted as an estimated relative uncertainty rather than as a confidence interval obtained from repeated measurements.
 
+\clearpage
+
 \subsection{Fitted hydraulic coefficients}
 \label{subsec:fitted_hydraulic_coefficients}
 
@@ -2905,6 +2930,8 @@ The quality of the fits was generally high. The coefficients of determination ra
 
 The lowest value of \(R^2\) was obtained for sample C1. This sample contained only a limited number of measured points, and the measured pressure drops were relatively low compared with the other sample groups. Consequently, the resulting approximation was more sensitive to individual measurement deviations and to the resolution of the differential-pressure measurement system.
 
+\clearpage
+
 \subsection{Comparison of the sample groups}
 \label{subsec:comparison_sample_groups}
 
@@ -2956,7 +2983,8 @@ The approximation was constrained to pass through the origin and to provide non-
 The coefficient \(A\) represents the linear viscous resistance of the tested sample and is inversely related to its intrinsic permeability. The coefficient \(B\) represents the nonlinear inertial contribution and is related to the Forchheimer coefficient. Their conversion into intrinsic material properties requires knowledge of the sample length and the thermophysical properties of the working fluid.
 
 The obtained results demonstrate clear differences in hydraulic resistance among the investigated porous samples. These differences reflect variations in pore size, pore morphology, porosity, tortuosity, and flow-path constrictions. The fitted coefficients therefore provide a suitable quantitative basis for the subsequent comparison between the optically determined microstructural parameters and the measured hydraulic behaviour of the porous materials.
-\newpage
+
+\clearpage
 
 \subsection{Discussion of results}
 
@@ -2979,12 +3007,15 @@ Figure~\ref{fig:B_porosity} compares the inertial coefficient $B$ with the measu
 
 Figure~\ref{fig:B_de} presents the dependence of the inertial coefficient $B$ on the average equivalent pore diameter. In comparison with porosity, a more pronounced relationship is observed for the metallic foams. Samples with larger pore diameters generally exhibit lower values of coefficient $B$, corresponding to reduced inertial pressure losses. This behaviour agrees with the physical expectation that increasing the characteristic flow passage reduces local acceleration of the fluid and therefore decreases form drag within the porous structure. For the ceramic and polymer foams the correlation is less evident, suggesting that additional geometric characteristics influence the hydraulic response.
 
+\clearpage
+
 \subsection{Conclusions from the hydraulic measurements}
 Samples A1 and A3 had similar porosities but different pressure losses. Within the metallic group the inertial coefficient $B$ tended to decrease with increasing equivalent pore diameter. The same trend was not apparent in the ceramic and polymer samples (Figure~\ref{fig:B_de}). Neither porosity nor a single pore-size descriptor was sufficient to predict the pressure loss across material classes.
 
 The fitted coefficients describe the measured pressure losses within the tested velocity range. Where the fit assigned a negligible value to $A$, the measurements did not resolve the viscous contribution well enough to estimate permeability from $K=\mu L/A$.
 
-\newpage
+\clearpage
+
 \section{Numerical study of microCT scanned structures}
 
 This chapter describes the numerical model of flow through porous material scanned by microCT.
@@ -2998,6 +3029,7 @@ The reconstructed geometry represents a separate specimen of the same type of co
 \caption{Sample used for the experimental measurements}
 \label{fig:exp_samples_spojeni}
 \end{figure}
+
 
 \subsection{Geometry}
 
@@ -3037,6 +3069,8 @@ Channel wall (WALL\_mid) and porous foam walls (WALL\_foam) are defined as separ
 \caption{CFD domain solved in ANSYS Fluent 2025 R2}
 \label{fig:vypoc_geom}
 \end{figure}
+
+\clearpage
 
 \subsection{Mesh sensitivity analysis}
 
@@ -3124,6 +3158,7 @@ Based on this observation, the pressure drop between inlet and outlet divided by
 \label{fig:line_a_dp}
 \end{figure}
 
+\clearpage
 
 \subsection{Validation - pressure drop}
 
@@ -3195,6 +3230,8 @@ table {
 \label{fig:line_a_dp_validation}
 \end{figure}
 
+\clearpage
+
 \subsection{Hydraulic characteristic}
 
 Figures \ref{fig:dp_xy}, \ref{fig:pathlines_velocity} and \ref{fig:profil_rychlosti} show the hydraulic characteristics of the flow through the porous structure at an inlet velocity of $0.26~\mathrm{m\,s^{-1}}$.
@@ -3227,6 +3264,7 @@ The maximal velocity inside the porous structure reaches up to 2x the inlet velo
 \label{fig:profil_rychlosti}
 \end{figure}
 
+\clearpage
 
 \subsection{Heat transfer coupled model}
 
@@ -3419,6 +3457,7 @@ table {
 \label{fig:flumech_alpha_dist_v}
 \end{figure}
 
+\clearpage
 
 \subsection{Thermal model setup}
 
@@ -3446,8 +3485,7 @@ Heat flux value is set as an input parameter, while the convection boundary cond
 \label{fig:thermal_model_domain}
 \end{figure}
 
-
-
+\clearpage
 
 \subsection{Thermal contacts}
 
@@ -3471,6 +3509,7 @@ TCC_{\text{contact}} = \frac{\lambda_{\text{Sn97Cu3}}}{t_{\text{soldered}}} = \f
 \label{fig:thermal_contact}
 \end{figure}
 
+\clearpage
 
 \subsection{Thermal validation}
 
@@ -3554,9 +3593,7 @@ table {
 \end{center}
 \end{figure}
 
-
-
-\pagebreak
+\clearpage
 
 \subsection{Results - porous foam temperature profiles}
 Figure \ref{fig:profily_mech_xy}(a) shows an example of the temperature profile of the porous foam structure.
@@ -3662,6 +3699,8 @@ The temperature reaches the surrounding fluid temperature in just under 1 mm fro
 \label{fig:profily_mech_2xx}
 \end{figure}
 
+\clearpage
+
 \subsection{Results - heat exhaust}
 
 The heat can be exhausted from the solid structure by two mechanisms: convection through the solid wall and through the porous foam structure.
@@ -3761,10 +3800,7 @@ fill between[of=bottomB and curve];
 \label{fig:pomer_exhaust}
 \end{figure}
 
-
-\pagebreak
-
-
+\clearpage
 
 \subsection{Effective height of the porous foam heat sink}
 
@@ -3823,42 +3859,36 @@ node[
 \label{fig:profily_mech_1x}
 \end{figure}
 
-Figure \ref{fig:profily_mech_2x} shows the effective height of the foam heat sink as a function of inlet velocity for different heat flux loads.
-As inlet velocity increases, the temperature difference between foam and coolant decays over a shorter distance. This observation identifies the region with the largest temperature change. It does not establish an optimum foam thickness.
+Figure~\ref{fig:profily_mech_2x} uses the six temperature profiles in Figures~\ref{fig:profily_mech_1xx} and~\ref{fig:profily_mech_2xx}. For each profile, the threshold temperature was calculated from its own wall-side value and $T_f=60~^\circ\mathrm{C}$. The first threshold crossing was located by linear interpolation between adjacent sections, spaced 0.02~mm apart. At 1~MW/m$^2$ the decay height falls from 0.343 to 0.138~mm as the inlet velocity increases from 0.05 to 1~m/s. At 0.1~m/s the three imposed heat fluxes yield approximately 0.284~mm: the wall temperature rises with heat flux, while the normalized profiles cross the threshold at practically the same distance.
 
-\doplnit{Ověřit shodu provozního bodu v obr.~\ref{fig:profily_mech_1x} a~\ref{fig:profily_mech_2x}. Při 0,05~m/s a 1~MW/m$^2$ vychází z teplotního profilu přibližně 0,34~mm, zatímco souhrnná data uvádějí 0,158~mm.}
-
-\begin{figure}[ht]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}
-\begin{axis}[
-    width=0.9\textwidth,
-    height=0.5\textwidth,
-    grid=both,
-    xlabel={Flow velocity $[m/s]$},
-    ylabel={Effective height $\boldsymbol{h_{\text{eff90}}}$ $[mm]$},
-    legend style={at={(0.98,0.98)},anchor=north east},
-    every axis plot/.append style={line width=1.4pt},
-]
-
-\addplot table[x=x, y=05heff90, col sep=semicolon, color=red] {heff_vysledky.csv};
-\addlegendentry{0.5 $\mathrm{MW\,m^{-2}}$}
-\addplot table[x=x, y=1heff90, col sep=semicolon, color=black] {heff_vysledky.csv};
-\addlegendentry{\phantom{0.}1\phantom{25} $\,\mathrm{MW\,m^{-2}}$}
-\addplot table[x=x, y=2heff90, col sep=semicolon, color=blue] {heff_vysledky.csv};
-\addlegendentry{2 $\mathrm{MW\,m^{-2}}$}
-
+\begin{axis}[width=0.47\linewidth,height=5.1cm,scale only axis=false,
+ title={$q^{\prime\prime}=1$ MW/m$^2$},xlabel={Inlet velocity [m/s]},ylabel={$h_{\mathrm{eff90}}$ [mm]},
+ ymin=0,ymax=0.4,ytick={0,0.1,0.2,0.3,0.4},xtick={0.05,0.3,1},xticklabels={0.05,0.3,1},enlarge x limits=0.16,
+ grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[only marks,mark=*,mark size=2.6pt,blue!65!black] coordinates {(0.05,0.3430346) (0.3,0.1862827) (1,0.1380423)};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[width=0.47\linewidth,height=5.1cm,scale only axis=false,
+ title={$v=0.1$ m/s},xlabel={Applied heat flux [MW/m$^2$]},ylabel={$h_{\mathrm{eff90}}$ [mm]},
+ ymin=0,ymax=0.4,ytick={0,0.1,0.2,0.3,0.4},xtick={0.5,1,2},enlarge x limits=0.16,
+ grid=major,tick label style={font=\small},label style={font=\small}]
+\addplot[only marks,mark=*,mark size=2.6pt,blue!65!black] coordinates {(0.5,0.2837582) (1,0.2838264) (2,0.2839768)};
 \end{axis}
 \end{tikzpicture}
-\caption{Effective height of the foam heat sink as a function of inlet velocity.}
+\caption{Temperature-decay height from the archived foam profiles for the velocity sweep (left) and heat-flux sweep (right). Each marker represents one simulated operating point.}
 \label{fig:profily_mech_2x}
 \end{figure}
 
-
-\pagebreak
+\clearpage
 
 \section{Porous material cooling channel - critical heat flux study}
 
+
+The pore-resolved calculations in Chapter~11 describe heat spreading in the solid matrix under imposed convection conditions. The question addressed here concerns the assembled component: at the same inlet temperature and flow rate, can a channel with a soldered copper insert carry a higher applied heat flux than the plain channel before the measured solid temperature rises sharply?
 
 The application of porous materials as an enhancement technique for high heat flux cooling has attracted considerable attention in recent years due to several mechanisms that may improve the thermal performance of cooling channels. The most straightforward explanation is the substantial increase in the effective heat transfer surface provided by the porous structure. Compared to a smooth cooling channel, the large internal surface area promotes convective heat transfer between the solid matrix and the coolant, allowing more efficient removal of thermal energy from the heated wall.
 \\
@@ -3877,11 +3907,11 @@ Although these mechanisms have been reported in the literature, their relative c
 \\
 The following section therefore presents the proof-of-concept experimental investigation performed within this work. The objective of the experiments is to evaluate whether a porous material integrated into the cooling channel can effectively delay the onset of critical heat flux under representative operating conditions and to assess its potential applicability for future plasma-facing components in nuclear fusion reactors.
 
-\pagebreak
+
 \subsection{Proof of concept experimental study}
 The proof-of-concept measurements were performed on the Heat Flux Experimental Loop (HEFEL), a recirculating water loop developed for high-heat-flux testing of actively cooled samples \mycite{Smolk2023}. The loop provides controlled coolant flow through a replaceable test section while the specimen is heated by electromagnetic induction. Coolant conditions and solid temperatures are monitored during the test, enabling both hydraulic characterization and identification of the onset of boiling crisis.
 
-For the present campaign, water was supplied to the test section at 70~kPa and an inlet temperature of 60~$^\circ$C. Hydraulic measurements were first carried out over a variable flow range to determine the pressure-drop characteristic of each sample. The subsequent high-heat-flux comparison used a fixed volumetric flow rate of 6~L/min, corresponding to an average velocity of approximately 0.25~m/s in the channel sample area. These boundary conditions are summarized in Table~\ref{tab:hefel_parameters}.
+The loop operated at an absolute pressure of 70~kPa with an inlet water temperature of 60~$^\circ$C. At this reference pressure the saturation temperature of water is approximately 90~$^\circ$C, corresponding to an inlet subcooling of about 30~K. Hydraulic measurements were first carried out over a variable flow range to determine the pressure-drop characteristic of each sample. The subsequent high-heat-flux comparison used a fixed volumetric flow rate of 6~L/min, corresponding to an average velocity of approximately 0.25~m/s in the channel sample area. These boundary conditions are summarized in Table~\ref{tab:hefel_parameters}.
 
 \begin{table}[ht!]
 \centering
@@ -3889,7 +3919,7 @@ For the present campaign, water was supplied to the test section at 70~kPa and a
 \hline
 Working fluid & Water \\
 \hline
-Test-section pressure & 70~kPa \\
+Absolute loop pressure & 70~kPa \\
 \hline
 Inlet coolant temperature & 60~$^\circ$C \\
 \hline
@@ -3904,12 +3934,11 @@ Heating method & Electromagnetic induction \\
 \label{tab:hefel_parameters}
 \end{table}
 
-\doplnit{U tlaku 70~kPa upřesnit podle záznamu HEFEL, zda jde o absolutní tlak, nebo o přetlak.}
 
 \begin{figure}[H]
   \centering
   \resizebox{0.94\textwidth}{!}{\input{hefel_schematic.tex}}
-  \caption{Schematic of the HEFEL experimental loop with the test section, pressure and temperature measurement points, induction heater, flowmeter, circulation pump, electric heater and cooler. Redrawn after \mycite{Smolk2023}, Fig.~2 (left).}
+  \caption{Schematic of the HEFEL experimental loop with the test section, pressure and temperature measurement points, induction heater, flowmeter, circulation pump, electric heater, cooler, expansion tank and pump bypass. Redrawn after \mycite{Smolk2023}, Fig.~2 (left).}
   \label{fig:hefel_schematic}
 \end{figure}
 
@@ -3933,6 +3962,20 @@ Thermocouples are inserted into the CuCrZr sample body to measure the solid temp
   \caption{Porous channel sample (left) and plain channel sample (right).}
   \label{fig:chf_vykres}
 \end{figure}
+
+\subsubsection{Heat source and induction-heating methodology}
+The high-heat-flux experiments associated with the doctoral work use electromagnetic induction as the external heat source. The method was selected because it provides contactless heating, allows thermocouples to be installed directly in the test specimen and can deliver a controllable load for repeated laboratory tests. Its main limitation is that the deposited power depends strongly on the electrical and magnetic properties of the heated material and is therefore not intrinsically uniform.
+
+The induction-heating methodology was developed through coupled electromagnetic and thermal-flow simulations and subsequent experimental validation. Because CuCrZr couples only weakly to the induction field, ferromagnetic steel sheets were added to the heated body to increase power deposition. The numerical workflow used ANSYS Maxwell to calculate electromagnetic losses and transferred the resulting volumetric heat source to the thermal/CFD model. Temperatures measured inside the specimen were then used to verify the predicted thermal response \mycite{S2023}. Figure~\ref{fig:indukce} summarizes the developed numerical and experimental workflow.
+
+\begin{figure}[ht!]
+  \centering
+  \includegraphics[width=13cm]{schema_indukce.jpg}
+  \caption{Numerical and experimental induction-heating methodology developed for high-heat-flux testing \mycite{S2023}.}
+  \label{fig:indukce}
+\end{figure}
+
+The porous-copper and plain-channel comparison used this heating principle \mycite{Smolk2024}. The validation of the heating method in the earlier study and the limiting heat flux measured in the present comparison are separate experimental results.
 
 \subsubsection{Material analysis}
 A porosity of 95.2~\%, measured by helium pycnometry, was corroborated by density measurements (0.443 g/cm$^3$), the standard deviation of porosity measurement is 0.2~\%.
@@ -4027,25 +4070,21 @@ Recent research on the Leidenfrost effect suggested a similar mechanism to preve
 The present measurements therefore support the hypothesis that the porous insert delays dryout under the investigated conditions; however, the relative roles of capillary transport, pore size and solid thermal conductivity cannot be separated from this dataset alone.
 
 \subsubsection{Conclusion of the proof of concept}
-The design of the cooling channel based on porous copper material was introduced for high heat flux cooling applications.
-The porous sample design was compared with the plain sample both experimentally and numerically.
-A series of experimental analyses were conducted to evaluate the properties of microstructure porous materials: pore diameter, strut diameter, porosity, and chemical composition.
-Empirical equations were used to evaluate the porous zone parameters for CFD analysis (Darcy--Forchheimer coefficients).
-Numerical simulation of experimental test section with cooling channel samples was performed in ANSYS Fluent 2023 Release 1 for both porous sample and plain sample.
-The pressure drop characteristics of the tested samples in the CFD analysis match the experimental data.
-\\
-\\
+At 6~L/min the plain CuCrZr channel showed a sharp temperature rise at approximately 4~MW/m$^2$. The porous channel continued to remove heat at 4.7~MW/m$^2$, the maximum load available from the induction heater. This comparison establishes the operating margin reached by the two specimens; determining CHF for the porous specimen would require a higher applied load.
 
-The plain sample reached critical heat flux at approximately 4~MW/m$^2$, whereas critical heat flux was not reached for the porous sample within the available heating-power range.
-Within the investigated boundary conditions, the porous insert therefore increased the demonstrated CHF margin relative to the plain channel, although the absolute CHF of the porous configuration remains above the maximum heat flux reached in the experiment.
+\clearpage
 
-\pagebreak
-\part{Results}
+\part{Results and Discussion}
 
 
+\section{Results}
 
-\section{Controlled porous geometries: parametric numerical study}
-\subsection*{Principal results}
+
+\subsection{Hydraulic and thermal results}
+
+
+\subsubsection{Controlled porous geometries: parametric numerical study}
+
 \begin{itemize}
     \item A controlled family of substitute porous geometries was used to isolate the influence of porosity $\varepsilon$ and tortuosity $\tau$ on hydraulic resistance.
     \item Permeability increased with porosity and decreased with tortuosity. The fitted relationship (Equation~\ref{eq:final_permeability_correlation}) was
@@ -4061,11 +4100,8 @@ Within the investigated boundary conditions, the porous insert therefore increas
     \item Validation against additively manufactured reference samples showed agreement of the predicted and measured pressure losses generally within approximately 10\,\% over most of the investigated range.
 \end{itemize}
 
-\subsection*{Interpretation}
-The controlled geometry study establishes the clearest causal relationship obtained in this dissertation: hydraulic performance cannot be attributed to porosity alone. Tortuosity modifies both the viscous and inertial parts of the pressure loss and must therefore be considered together with porosity. The value of the substitute geometries is that they remove much of the morphological ambiguity present in commercial foams and make it possible to distinguish these effects independently. At the same time, the correlations are valid for the investigated family of geometries and should not be interpreted as universal correlations for arbitrary porous materials.
+\subsubsection{Experimental hydraulic characterization of real porous materials}
 
-\section{Experimental hydraulic characterization of real porous materials}
-\subsection*{Principal results}
 \begin{itemize}
     \item Commercial porous samples were characterized by microscopy and pressure-drop measurements and described using Darcy--Forchheimer parameters.
     \item Materials of similar measured porosity exhibited different pressure-loss characteristics.
@@ -4073,11 +4109,8 @@ The controlled geometry study establishes the clearest causal relationship obtai
     \item Fitted pressure-loss coefficients described the tested samples across the measured velocity range. For six samples the viscous term was too small to identify permeability reliably.
 \end{itemize}
 
-\subsection*{Interpretation}
-This experimental result provides an important qualification to the parametric numerical study. The controlled study shows that hydraulic behaviour can be related quantitatively to well-defined geometrical parameters, whereas the real materials demonstrate that common nominal descriptors do not contain enough information to reconstruct those governing geometrical features. In practical design, the missing information is associated with features such as pore connectivity, local constrictions, strut morphology and effective tortuosity. Consequently, real porous materials require either richer geometrical characterization or direct hydraulic calibration before their pressure losses can be predicted reliably.
+\subsubsection{microCT-based CFD of the real porous structure}
 
-\section{microCT-based CFD of the real porous structure}
-\subsection*{Principal results}
 \begin{itemize}
     \item The real porous geometry reconstructed from micro-computed tomography was used for pore-resolved CFD and a solid thermal model with separate convection coefficients for the wall and foam.
     \item The pressure-drop curve rises with velocity but lies below the measurements. The thermal model captures the rise in thermocouple temperature with applied heat flux; at the four plotted loads the surface-average prediction differs from the local measurement by about 2--14~K.
@@ -4085,11 +4118,8 @@ This experimental result provides an important qualification to the parametric n
     \item The temperature profiles place the largest solid-to-fluid temperature differences close to the heated wall. The characteristic decay length decreases as inlet velocity increases.
 \end{itemize}
 
-\subsection*{Interpretation}
-The microCT study bridges the gap between the idealized and real material descriptions. Unlike a porous-zone model, the reconstructed geometry resolves the local flow paths and solid matrix directly and therefore captures effects that cannot be represented by porosity or PPI alone. The results also show that increasing the total porous volume does not necessarily increase useful heat transfer: once the thermally active region becomes thin relative to the total foam thickness, additional material contributes little to heat removal while it can still contribute to hydraulic resistance and manufacturing complexity. The quantity $h_{\mathrm{eff90}}$ is therefore useful primarily as a design interpretation of the simulations rather than as a universal material constant.
+\subsubsection{High-heat-flux proof-of-concept experiment}
 
-\section{High-heat-flux proof-of-concept experiment}
-\subsection*{Principal results}
 \begin{itemize}
     \item A plain CuCrZr cooling channel and a channel containing a porous copper insert were compared at an inlet water temperature of 60~$^\circ$C and a flow rate of 6~L/min.
     \item The plain channel reached boiling crisis at approximately 4~MW/m$^2$.
@@ -4097,51 +4127,42 @@ The microCT study bridges the gap between the idealized and real material descri
     \item The porous insert introduced a hydraulic penalty, while post-test inspection also identified the quality of the soldered thermal contact as an important manufacturing limitation.
 \end{itemize}
 
-\subsection*{Interpretation}
-The experiment provides a proof of concept rather than a complete CHF characterization. It demonstrates that, for the investigated samples and operating conditions, the porous channel sustained a heat flux above the CHF observed for the plain channel. It does not determine the absolute CHF enhancement factor and does not separate the contributions of capillary transport, phase redistribution, local mixing and solid heat spreading. The result is nevertheless important because it connects the preceding hydraulic and numerical studies to the high-heat-flux operating regime for which the cooling concept is ultimately intended.
+\clearpage
 
-\pagebreak
-\part{Synthesis and Discussion of the Research Results}
+\section{Synthesis and Discussion}
 
-\section{Progression from controlled geometry to high-heat-flux demonstration}
-The four research work packages form a sequence of increasing geometrical and experimental realism. The substitute geometries first isolate the effects of porosity and tortuosity under controlled conditions. Experiments on commercial porous materials then show the limitation of transferring simple morphology descriptors directly to real structures. The microCT-based CFD resolves the actual geometry and provides local information about flow and heat transfer that cannot be obtained from bulk pressure-drop data alone. Finally, the high-heat-flux experiment tests whether the porous concept retains a thermal advantage when approaching boiling crisis.
 
-This progression is central to the interpretation of the dissertation. No single model or experiment is sufficient by itself. The idealized geometries are suitable for identifying trends, the hydraulic experiments are necessary for characterizing real materials, the microCT model explains local transport in the real structure, and the CHF experiment demonstrates the relevance of the concept under severe thermal loading.
+\subsection{Interpretation of the hydraulic and thermal measurements}
+\subsubsection{Hydraulic resistance and thermal response}
+In the printed samples, tortuosity could be varied at fixed porosity. Both terms in the pressure-loss fit changed when the flow path was lengthened. For the commercial samples these quantities could not be separated by microscopy: samples of comparable porosity gave different pressure losses. In six cases the fitted viscous coefficient was effectively zero over the measured range. Inverting that coefficient to report a permeability would give a value dominated by fitting uncertainty. The measured pressure-drop curve is the more useful input for sizing a pump in those cases.
 
-\section{Hydraulic resistance versus thermal benefit}
-The main engineering trade-off identified by the work is the competition between thermal enhancement and hydraulic resistance. Increasing the complexity or amount of porous material may increase internal heat-transfer area and promote liquid redistribution, but it simultaneously increases the pressure loss. The results therefore do not support maximizing porosity, foam thickness or surface area independently. A useful porous cooling design must be selected as a coupled hydraulic--thermal problem.
+The microCT reconstruction supplies information missing from the bulk hydraulic fit. The predicted pressure drop lay below the measured curve. In the thermal comparison, the calculated surface-average temperature differed from the local thermocouple reading by about 2--14~K across the four loads. Those differences include the mismatch between the spatial average in the model and the measurement location. They limit the precision with which a local solid temperature can be inferred from this comparison.
 
-The parametric correlations provide a quantitative description of this trade-off for the controlled geometries. The real-material experiments then show why this trade-off cannot be evaluated from porosity or PPI alone. For a practical component, permeability and inertial resistance must either be measured or obtained from a numerical model that resolves enough of the real geometry to reproduce the hydraulic behaviour.
+\subsubsection{Temperature decay in the foam}
+Figure~\ref{fig:profily_mech_2x} separates the effect of flow rate from that of imposed heat flux. At fixed heat flux, the rise in velocity shortened the distance over which the solid-to-fluid temperature difference fell to one tenth of its wall-side value. At fixed velocity, increasing the load from 0.5 to 2~MW/m$^2$ changed the absolute temperatures but left this normalized distance practically unchanged. A thickness selection would require calculations with different physical insert thicknesses, including their effect on pressure loss and the thermal resistance of the solder joint.
 
-\section{Role of solid thermal conductivity and active porous volume}
-The microCT calculations show that the solid matrix participates directly in heat spreading and that this contribution depends strongly on material thermal conductivity. At the same time, the effective heat-sink-height analysis indicates that the solid temperature approaches the fluid temperature within a fraction of the installed foam height. These two findings must be considered together: a high-conductivity matrix can distribute heat efficiently, but simply increasing the foam thickness does not guarantee additional benefit once the thermally active region is already contained within a much thinner layer.
+\subsubsection{Operating margin of the assembled channel}
+The HEFEL temperature traces identify two different limits. The plain-channel test ended when the solid temperatures rose sharply at approximately 4~MW/m$^2$. The porous-channel test ended when the heater reached its available power at 4.7~MW/m$^2$. Both samples saw the same inlet temperature and flow rate. The difference establishes an increase in the heat flux sustained in this comparison. The thermocouples were in the CuCrZr body; their readings alone cannot identify how much of the increase arose from liquid redistribution, solid conduction or delayed formation of dry patches.
 
-This result provides a direct design implication from the available data. Porous-layer thickness should be treated as an optimization variable and should not be chosen solely from manufacturing convenience or the assumption that more porous material automatically provides more cooling capacity.
+\clearpage
 
-\section{Interpretation of the CHF proof of concept}
-The high-heat-flux experiment supports the use of porous structures close to the boiling limit, but the conclusion must remain within the experimental evidence. The plain channel reached CHF at approximately 4~MW/m$^2$, whereas the porous channel remained stable to the maximum applied heat flux of 4.7~MW/m$^2$. Because the heating system reached its power limit first, the CHF of the porous configuration is known only to be above the maximum heat flux achieved in this campaign.
+\part{Fulfilment of Objectives and Conclusions}
 
-The experiment therefore demonstrates a higher \emph{observed operating margin} for the porous configuration, not a quantified universal CHF enhancement factor. The measurements also do not identify one unique physical mechanism responsible for the improvement. Capillary rewetting, flow redistribution, mixing and solid heat spreading remain plausible and mutually interacting mechanisms. Separating them would require additional dedicated experiments, which are outside the scope of this dissertation and are not necessary for the proof-of-concept conclusion established here.
 
-\section{Limits of generalization}
-The results define a consistent engineering picture but they should not be generalized beyond the investigated geometries, materials and operating conditions without validation. The fitted permeability and Forchheimer correlations describe the controlled substitute-geometry family. The commercial-foam experiments demonstrate that simpler nominal descriptors are insufficient for real materials. The microCT results apply to the reconstructed samples and boundary conditions, while the CHF experiment establishes a comparative result for the tested plain and porous channels rather than a universal porous-channel CHF correlation.
+\section{Fulfilment of Objectives and Evaluation of Hypotheses}
 
-These limitations do not reduce the value of the results; they define the appropriate level at which each result can be used. The main transferable outcome is therefore the combined methodology and design logic rather than one universal numerical coefficient.
 
-\pagebreak
-\part{Fulfilment of the Research Objectives and Scientific Contribution}
+\subsection{Research objectives}
 
-\section{Fulfilment of the research objectives}
-
-\subsection{Objective 1: Develop and experimentally validate numerical models capable of predicting flow and heat transfer inside porous cooling channels}
+\subsubsection{Objective 1: Develop and experimentally validate numerical models capable of predicting flow and heat transfer inside porous cooling channels}
 \textbf{Status: Fulfilled within the investigated geometries and operating range.}
 \begin{itemize}
     \item The substitute-geometry CFD methodology was validated against additively manufactured reference samples using pressure-drop measurements.
-    \item The microCT-based model was validated against hydraulic measurements and against the measured thermal response.
+    \item The microCT calculation reproduced the increase of pressure loss with velocity and underpredicted its magnitude. At the four thermal loads, calculated surface-average temperatures and local thermocouple readings differed by approximately 2--14~K.
     \item Together, the two modelling levels provide a parametric tool for identifying trends and a detailed geometry-resolved tool for local transport analysis.
 \end{itemize}
 
-\subsection{Objective 2: Experimentally characterize the hydraulic and thermal behaviour of selected porous materials}
+\subsubsection{Objective 2: Experimentally characterize the hydraulic and thermal behaviour of selected porous materials}
 \textbf{Status: Fulfilled for the selected materials and tested conditions.}
 \begin{itemize}
     \item Hydraulic characteristics of the investigated porous materials were measured and reduced to Darcy--Forchheimer parameters.
@@ -4149,15 +4170,15 @@ These limitations do not reduce the value of the results; they define the approp
     \item The porous-sample CHF itself was not reached; therefore the experiment defines a demonstrated lower bound of thermal performance rather than the absolute CHF of the porous configuration.
 \end{itemize}
 
-\subsection{Objective 3: Quantify the influence of key microstructural parameters on pressure losses and heat-transfer performance}
+\subsubsection{Objective 3: Quantify the influence of key microstructural parameters on pressure losses and heat-transfer performance}
 \textbf{Status: Fulfilled for controlled geometries; only partially transferable to real foams.}
 \begin{itemize}
     \item Quantitative correlations between porosity, tortuosity, permeability and inertial resistance were obtained for the controlled geometry family.
     \item Neither measured porosity nor mean equivalent pore diameter accounted for the hydraulic differences across all commercial samples.
-    \item The microCT analysis demonstrated the importance of solid thermal conductivity and of the thermally active porous-layer thickness for heat transfer.
+    \item The material comparison quantified the influence of solid conductivity on the temperature field. The profiles yielded a temperature-decay distance for six operating points; the study did not vary physical layer thickness to establish its optimum.
 \end{itemize}
 
-\subsection{Objective 4: Assess advantages and limitations of porous cooling channels relative to conventional high-heat-flux cooling concepts}
+\subsubsection{Objective 4: Assess advantages and limitations of porous cooling channels relative to conventional high-heat-flux cooling concepts}
 \textbf{Status: Partially fulfilled.}
 \begin{itemize}
     \item The direct experiment demonstrated a higher observed heat-flux margin for the porous channel than for the tested plain CuCrZr channel.
@@ -4165,7 +4186,7 @@ These limitations do not reduce the value of the results; they define the approp
     \item No direct common-rig comparison with swirl-tube or hypervapotron geometries was performed; conclusions relative to these established concepts therefore remain based on the literature review and engineering comparison rather than a direct experiment.
 \end{itemize}
 
-\subsection{Objective 5: Formulate recommendations for design and optimization of porous cooling structures}
+\subsubsection{Objective 5: Formulate recommendations for design and optimization of porous cooling structures}
 \textbf{Status: Fulfilled on the basis of the combined numerical and experimental results.}
 \begin{itemize}
     \item Porous materials should not be selected from porosity or PPI alone; permeability and Forchheimer resistance should be measured or validated numerically.
@@ -4175,22 +4196,26 @@ These limitations do not reduce the value of the results; they define the approp
     \item Final component assessment should combine hydraulic characterization, validated CFD and high-heat-flux testing rather than relying on one morphology descriptor or one porous-medium correlation.
 \end{itemize}
 
-\section{Evaluation of the research hypotheses}
+\clearpage
 
-\subsection{H1: Hydraulic resistance does not constitute a fundamental limitation if the porous geometry is optimized}
+\subsection{Evaluation of the research hypotheses}
+
+\subsubsection{H1: Hydraulic resistance does not constitute a fundamental limitation if the porous geometry is optimized}
 \textbf{Evaluation: Partially supported; practical hydraulic feasibility was not established for a reactor component.}
 
 The numerical and experimental results show that hydraulic resistance is quantifiable and depends systematically on porosity, tortuosity and real pore morphology. They support the possibility of selecting geometries with more favourable hydraulic characteristics. However, the present work does not establish an optimized practical component or demonstrate that its additional pumping power is acceptable under reactor operating conditions. The geometry-dependence of the pressure loss is therefore supported, whereas the broader engineering claim that hydraulic resistance does not constitute a fundamental limitation remains unverified by the available results.
 
-\subsection{H2: Microstructural characteristics can be used to predict hydraulic behaviour prior to flow testing}
+\subsubsection{H2: Microstructural characteristics can be used to predict hydraulic behaviour prior to flow testing}
 \textbf{Evaluation: Not confirmed in its original general form.}
 
 For the controlled substitute geometries, porosity and tortuosity were quantitatively related to hydraulic parameters. For the real porous materials, however, the descriptors available from conventional characterization, specifically measured porosity and mean equivalent pore diameter, did not uniquely determine the measured hydraulic response. For example, the pore-diameter trend observed for the metallic samples did not extend to the ceramic and polymer groups. A prediction before flow testing was therefore not established for the commercial samples.
 
-\subsection{H3: Porous structures increase the critical heat-flux margin}
+\subsubsection{H3: Porous structures increase the critical heat-flux margin}
 \textbf{Evaluation: Supported by the comparative proof of concept, but not quantified as an absolute CHF enhancement factor.}
 
 The plain channel reached CHF at approximately 4~MW/m$^2$, whereas the porous sample remained stable at 4.7~MW/m$^2$. The experiment therefore supports the hypothesis that the porous configuration can extend the operating margin before boiling crisis under the investigated conditions. Because the heating-power limit was reached before CHF occurred in the porous sample, the absolute porous-channel CHF and the exact enhancement factor were not determined.
+
+\clearpage
 
 \section{Original scientific contribution}
 I carried out all the research reported in the publications on which I am first author.
@@ -4199,35 +4224,23 @@ The original scientific contribution of the dissertation can be summarized in fi
 \begin{enumerate}
     \item \textbf{Controlled hydraulic correlations.} Quantitative relationships were obtained between porosity, tortuosity and Darcy--Forchheimer hydraulic parameters for the investigated substitute-geometry family, allowing the independent effects of these geometrical variables to be interpreted.
     \item \textbf{Identification of the limit of nominal foam descriptors.} Across the tested materials, neither measured porosity nor mean equivalent pore diameter provided a general prediction of pressure loss. Nominal specifications such as PPI cannot supply the missing information on flow-path geometry.
-    \item \textbf{Geometry-resolved microCT methodology.} A microCT-based CFD approach was developed and validated for both hydraulic and thermal behaviour of the real porous structure, enabling local transport mechanisms to be studied without replacing the foam by a homogeneous porous zone.
-    \item \textbf{Effective heat-sink-height interpretation.} The quantity $h_{\mathrm{eff90}}$ was used to describe the thermally active part of the porous structure and to show that additional foam thickness does not necessarily produce a proportional thermal benefit.
+    \item \textbf{Geometry-resolved microCT methodology.} The reconstructed flow passages were used to predict pressure loss and obtain convection coefficients for the solid thermal model. Pressure-loss measurements and thermocouple readings provided independent checks on the two calculations.
+    \item \textbf{Effective heat-sink-height interpretation.} The section-averaged solid temperature profiles gave a reproducible decay distance, $h_{\mathrm{eff90}}$, for comparing flow rates and thermal loads in the same geometry.
     \item \textbf{High-heat-flux proof of concept.} A porous copper cooling channel sustained the maximum applied heat flux of 4.7~MW/m$^2$ without reaching CHF, while the plain reference channel reached CHF at approximately 4~MW/m$^2$, demonstrating a higher observed operating margin of the porous concept under the investigated conditions.
 \end{enumerate}
 
 The broader contribution is the connection of these five results into one design framework. The dissertation shows that a porous cooling channel cannot be assessed from thermal performance or morphology alone: geometrical characterization, hydraulic resistance, local heat transfer, material conductivity, thermal contact and boiling-limit behaviour must be considered together.
 
-\pagebreak
-\part{Conclusion}
+\clearpage
 
-\section{Main conclusions}
-\begin{enumerate}
-    \item Porous cooling structures provide a credible route to extending the thermal operating margin of water-cooled high-heat-flux components, but the thermal benefit is coupled directly to increased hydraulic resistance.
-    \item For controlled geometries, porosity and tortuosity provide a strong quantitative description of hydraulic behaviour. For real foams, common nominal parameters such as porosity and PPI are not sufficient by themselves, and hydraulic calibration or richer geometrical information is required.
-    \item Geometry-resolved microCT simulations show that solid thermal conductivity and the thickness of the thermally active porous region strongly influence heat removal. Increasing total foam thickness alone is therefore not a reliable route to higher performance.
-    \item The high-heat-flux proof-of-concept experiment demonstrated a higher observed operating margin for the porous channel: the plain reference reached CHF at approximately 4~MW/m$^2$, whereas the porous channel remained stable up to the available experimental limit of 4.7~MW/m$^2$.
-    \item The performance of a practical porous cooling component depends not only on pore morphology but also on manufacturing quality, particularly the thermal contact between the porous insert and the structural material.
-\end{enumerate}
+\section{Conclusions}
+For the controlled geometries, porosity and tortuosity together describe the change in hydraulic resistance. Among commercial samples, a measured porosity and a nominal pore count are insufficient to select interchangeable inserts. Pressure-drop measurements provide the basis for checking an insert against the pumping capacity of a particular circuit.
 
-\section{Design implications}
-The results indicate that porous cooling structures should be designed as coupled hydraulic--thermal systems. The objective is not to maximize one parameter such as porosity, surface area or foam thickness, but to select a structure that provides an acceptable balance between permeability, inertial resistance, active heat-transfer volume, solid heat spreading and manufacturing quality. The combined use of hydraulic measurements, validated CFD and high-heat-flux testing provides a practical route for this optimization.
+In HEFEL the copper insert sustained 4.7~MW/m$^2$ at 6~L/min, above the approximately 4~MW/m$^2$ limit measured on the plain reference channel. This result applies to the tested specimens, joint and inlet conditions. The experiment established neither the CHF of the porous specimen nor its performance relative to a swirl tube or a hypervapotron.
 
-\section{Scope of the conclusions}
-The conclusions are restricted to the investigated samples, geometries and operating conditions. The work does not provide a universal porous-medium pressure-loss correlation, does not determine the absolute CHF of the porous proof-of-concept sample and does not experimentally compare the porous concept with swirl-tube or hypervapotron channels in a common test rig.
+A practical application is a short porous insert beneath the region of peak surface heat flux. The remaining length of the channel can retain a plain cross-section. This arrangement allows the channel body to be machined with a simple passage and the foam to be joined locally, avoiding the need to machine an enhanced internal geometry along the entire channel. Its feasibility depends on the quality of the thermal joint and on the pressure drop through the inserted length. The manufacturing cost and pumping-power savings of a locally reinforced component remain to be quantified.
 
-\section{Overall outcome}
-The experiments and models identify three quantities needed to assess a porous insert: pressure loss through the foam, the temperature drop across its joint with the wall and the heat flux sustained by the assembled channel. The last of these exceeded the plain-channel limit in the HEFEL comparison.
-
-\pagebreak
+\clearpage
 
 \part{Bibliography}
 \printbibliography[filter=otherrefs,title={References},resetnumbers=true]
@@ -4242,7 +4255,11 @@ The experiments and models identify three quantities needed to assess a porous i
 
 \clearpage
 \appendix
+
+\clearpage
+
 \part{Appendices}
+
 
 \section{Complete pressure-drop characteristics of substitute porous geometries}
 \label{app:substitute-results}
@@ -4281,6 +4298,7 @@ The following figures collect the complete set of pressure-drop characteristics 
 
 % Vysází všechny čekající obrázky z Appendix A
 % a teprve potom začne Appendix B.
+
 \clearpage
 
 \section{Complete hydraulic measurements of commercial porous samples}

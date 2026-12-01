@@ -13,16 +13,16 @@
 \draw (4.4,9.88) -- (7.6,9.88);
 \draw[pipe] (7.6,10) -- (10.8,10) -- (10.8,6.9);
 \node[lab,above] at (6,10.6) {Test section};
-\node[smalllab,below] at (6,9.46) {Hypervapotron sample};
+
 % sensors
-\draw (3.9,10) -- (3.9,11.15);
+\draw (3.9,10) -- (3.9,11.13);
 \draw[component] (3.9,11.48) circle (.35);
 \node[smalllab] at (3.9,11.48) {P,T};
-\draw (8,10) -- (8,11.15);
+\draw (8,10) -- (8,11.13);
 \draw[component] (8,11.48) circle (.35);
 \node[smalllab] at (8,11.48) {P,T};
 % valves left/right of test section
-\draw[pipe] (2.7,9.87)--(2.7,10.13) (2.7,10) -- (3.1,10);
+
 \draw[pipe] (2.7,9.82) -- (3.1,10.18) -- (3.1,9.82) -- (2.7,10.18) -- cycle;
 \draw[pipe] (8.55,9.82) -- (8.95,10.18) -- (8.95,9.82) -- (8.55,10.18) -- cycle;
 % inductive coil and AC unit
@@ -47,7 +47,7 @@
 \draw[component] (3.5,1.45) rectangle (5.85,2.25);
 \draw[pipe] (3.65,1.85) -- (3.95,1.85) -- (4.23,2.05) -- (4.5,1.65) -- (4.75,2.05) -- (5.0,1.65) -- (5.25,1.85) -- (5.65,1.85);
 \node[lab,below] at (4.68,1.26) {Electric heater};
-\draw[pipe] (4.5,2.25) -- (4.5,2.65);
+\draw[pipe] (4.5,2.25) -- (4.5,2.67);
 \draw[component] (4.5,2.95) circle (.28);
 \node at (4.5,2.95) {$\sim$};
 \draw[pipe] (5.85,1.85) -- (9.35,1.85);
@@ -68,16 +68,19 @@
 \draw[->] (11.82,5.78) -- (12.25,5.78);
 \draw[->] (10.8,8.2) -- (10.8,8.63);
 \draw[->] (10.8,4.53) -- (10.8,4.95);
+\foreach \x/\y in {1.45/10,2.23/10,9.85/3.45,7.9/1.85,2/1.85}{\fill (\x,\y) circle (1.15pt);}
 % bypass between cooler and pump
 \draw[pipe] (9.85,3.45) -- (7.9,3.45) -- (7.9,1.85);
 \draw[pipe] (7.76,2.7) -- (8.04,3.02) -- (8.04,2.7) -- (7.76,3.02) -- cycle;
 \draw[->] (8.5,3.45) -- (8.05,3.45);
+\node[lab,anchor=east] at (7.65,2.85) {Pump bypass};
 % expansion tank top left
 \draw[component,rounded corners=3pt] (.85,11.9) rectangle (2.05,13.25);
 \draw (0.85,12.7) -- (2.05,12.7);
 \draw (1.57,12.82)--(1.45,12.61)--(1.33,12.82)--cycle;
 \draw[pipe] (1.45,11.9) -- (1.45,10);
 \draw[pipe] (1.31,10.8)--(1.59,11.12)--(1.59,10.8)--(1.31,11.12)--cycle;
+\node[lab,anchor=west] at (2.18,12.55) {Expansion tank};
 % safety outlet on upper pipe
 \draw[pipe] (2.23,10) -- (2.23,10.95);
 \draw[pipe] (2.09,10.36)--(2.37,10.68)--(2.37,10.36)--(2.09,10.68)--cycle;
