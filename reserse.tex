@@ -27,7 +27,7 @@
 \usepackage{tikz,colortbl,amsmath}
 \usetikzlibrary{calc}
 \usepackage{zref-savepos}
-\usepackage{adjustbox}
+\usepackage[export]{adjustbox}
 \usepackage{etoolbox}
 \usepackage{bookmark}
 \usepackage{booktabs}
@@ -101,7 +101,7 @@
     \subsection*{Department of Energetics}
     \vspace*{3cm}
 
-    \includegraphics[width=9cm]{logo_cvut.jpg}
+    \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{logo_cvut.jpg}
     \section*{Ph.D. Thesis}
     \subsection*{\thesistitle}
 
@@ -156,7 +156,13 @@ Disertační práce se zabývá hydraulickými a tepelnými vlastnostmi chladic�
 
 \pagebreak
 \setcounter{tocdepth}{2}
+\begingroup
+\small
+\makeatletter
+\patchcmd{\l@section}{1.0em}{0.45em}{}{}
+\makeatother
 \tableofcontents
+\endgroup
 \pagebreak
 
 \section*{List of Abbreviations}
@@ -373,7 +379,7 @@ Figure \ref{fig:silocary_tok} illustrates the magnetic geometry of a tokamak tog
 \begin{figure}[!htbp]
   \centering
       \centering
-      \includegraphics[height=6cm]{silocary_tok.png}
+      \includegraphics[height=6cm,keepaspectratio,max width=\linewidth]{silocary_tok.png}
       \caption{Tokamak magnetic geometry and representative trapped-ion trajectories \cite{mlynar}.}
       \label{fig:silocary_tok}
 \end{figure}
@@ -408,13 +414,13 @@ The stellarator concept was introduced by Lyman Spitzer in the early 1950s withi
   \centering
   \begin{minipage}{0.35\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{prvni_stelarator.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{prvni_stelarator.png}
       \caption{Early stellarator design developed within Project Matterhorn \cite{spitzer_paw_2024}.}
       \label{fig:prvni_stell}
   \end{minipage}\hfill
   \begin{minipage}{0.60\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{stellaratory_dva.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{stellaratory_dva.png}
       \caption{Representative stellarator coil concepts: classical stellarator (left) and torsatron/heliotron (right) \cite{kniha_2018}.}
       \label{fig:dva_stell}
   \end{minipage}
@@ -481,14 +487,14 @@ In the case of a stellarator design, number of degrees of freedom is typically m
   
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[height=0.5\linewidth]{stellarator_geometry_1.png}
+      \includegraphics[height=0.5\linewidth,keepaspectratio,max width=\linewidth]{stellarator_geometry_1.png}
       \caption{Plasma geometry \cite{Endler2021}.}
       \label{fig:imagestell1}
   \end{minipage}
   \hspace{0cm}
   \begin{minipage}{0.45\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{magnetic_geom.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{magnetic_geom.png}
       \caption{Magnetic geometry coordinates \cite{Jorge2023}.}
       \label{fig:imagestell2}
   \end{minipage}
@@ -507,22 +513,22 @@ The elementary quantities are: major radius $R$, minor radius $a$, aspect ratio 
   \centering
   \begin{minipage}{0.157\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{stell_cut_1.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{stell_cut_1.png}
       \par{\small a}
   \end{minipage}
   \begin{minipage}{0.18\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{stell_cut_2.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{stell_cut_2.png}
       \par{\small b}
   \end{minipage}
   \begin{minipage}{0.27\textwidth}
     \centering
-    \includegraphics[width=\linewidth]{tokamak_cut_1.png}
+    \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{tokamak_cut_1.png}
     \par{\small c}
 \end{minipage}
 \begin{minipage}{0.27\textwidth}
   \centering
-  \includegraphics[width=\linewidth]{tokamak_cut_2.png}
+  \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{tokamak_cut_2.png}
   \par{\small d}
 \end{minipage} 
 \caption{Stellarator W7-X (a,b) and tokamak (c,d) magnetic surfaces \cite{Chen2011,Barton2015,Wang2020}.}
@@ -546,7 +552,7 @@ The tokamak had a major radius of approximately 3 m and a minor radius of about 
 \begin{figure}[!htbp]
   \centering
       \centering
-      \includegraphics[height=6.9cm]{jet_record.jpg}
+      \includegraphics[height=6.9cm,keepaspectratio,max width=\linewidth]{jet_record.jpg}
       \caption{Tokamak JET record of achieved fusion power \cite{jet_record}.}
       \label{fig:jet_record}
 \end{figure}
@@ -561,7 +567,7 @@ Figure \ref{fig:jet_obrazek} shows the JET tokamak schematic, including the vacu
 \begin{figure}[!htbp]
   \centering
       \centering
-      \includegraphics[height=6.9cm]{jet_obrazek.jpg}
+      \includegraphics[height=6.9cm,keepaspectratio,max width=\linewidth]{jet_obrazek.jpg}
       \caption{Tokamak JET schematic \cite{jet_obrazek}.}
       \label{fig:jet_obrazek}
 \end{figure}
@@ -579,13 +585,13 @@ The Wendelstein I devices marked the beginning of stellarator research in German
   \centering
   \begin{minipage}{0.42\textwidth}
       \centering
-      \includegraphics[height=3.7cm]{wend_2.png}
+      \includegraphics[height=3.7cm,keepaspectratio,max width=\linewidth]{wend_2.png}
       \caption{W7-X's cooling piping \cite{iter2023stellarator}.}
       \label{fig:wend_1}
   \end{minipage}\hfill
   \begin{minipage}{0.55\textwidth}
       \centering
-      \includegraphics[trim={2mm 5mm 2mm 2mm},clip, height=3.7cm]{wcivky.png}
+      \includegraphics[trim={2mm 5mm 2mm 2mm},clip, height=3.7cm,keepaspectratio,max width=\linewidth]{wcivky.png}
       \caption{W7-X magnetic coils and surfaces \cite{Pedersen2016}.}
       \label{fig:wend_2}
   \end{minipage}
@@ -597,7 +603,7 @@ Wendelstein 7-A, operational from 1975 to 1985, was the first large-scale stella
 In 1988, Wendelstein 7-AS was introduced as an "Advanced Stellarator" at IPP. This machine, operational until 2002, had a major radius of 2 meters, a minor radius of approximately 0.2 meters, and magnetic fields up to 2.5 Tesla. Unlike its predecessors, Wendelstein 7-AS was the first large stellarator to incorporate modular coils. This design innovation allowed greater flexibility in shaping the magnetic fields, thereby improving plasma confinement and reducing Pfirsch-Schlüter currents, which are detrimental to confinement.
 Wendelstein 7-AS achieved several notable milestones, including record plasma performance, with ion temperatures (Ti) reaching approximately 1.5 keV and electron temperatures (Te) around 6 keV. Furthermore, in 1992, it was the first stellarator to achieve high-confinement (H-mode) operation, which had previously been observed only in tokamaks. Another important innovation was the development of the island divertor concept, designed to control plasma impurities and heat loads on the reactor walls.
 \begin{figure}[!htbp]
-  \includegraphics[width=10cm]{w7x_pohled.png}
+  \includegraphics[width=10cm,keepaspectratio,max width=\linewidth]{w7x_pohled.png}
   \centering
   \caption{In November 2011 it was still possible to look inside the Wendelstein 7-X: A worker is standing inside the bright yellow plasma vessel around which the solenoids are coiled. The photograph also shows the supporting structure and the outer vessel that encases the numerous cooling pipes and power supply lines \cite{maxplanck_wendelstein_2014}.}
   \label{fig:w7x_pohled}
@@ -610,7 +616,7 @@ Healias is a design study for an upgraded five-periodic stellarator, performed a
 \begin{figure}[!htbp]
   \centering
       \centering
-      \includegraphics[height=5cm]{stell_tok.png}
+      \includegraphics[height=5cm,keepaspectratio,max width=\linewidth]{stell_tok.png}
       \caption{The left side shows operation windows of ASDEX Upgrade (AUG), JET and ITER in dimensionless engineering parameters with isocontours of dimensionless physics parameters at constant plasma density. The right side shows the same for the HELIAS line. The dotted line on the right side is the projection of the collisionallity of W7-X into the plane of HELIAS 5-B \cite{Warmer2016}.}
       \label{fig:stell_tok}
 \end{figure}
@@ -627,7 +633,7 @@ The design and construction of the COMPASS-U tokamak involve broad participation
 
 
 \begin{figure}[!htbp]
-  \includegraphics[width=8cm]{compass_u.png}
+  \includegraphics[width=8cm,keepaspectratio,max width=\linewidth]{compass_u.png}
   \centering
   \caption{Schematic cross-section of the COMPASS-U tokamak.}
   \label{fig:compass}
@@ -651,7 +657,7 @@ The company's experimental program has progressed through several prototype devi
 \begin{figure}[!htbp]
   \centering
       \centering
-      \includegraphics[height=6cm]{st_40.jpg}
+      \includegraphics[height=6cm,keepaspectratio,max width=\linewidth]{st_40.jpg}
       \caption{ST-40 design schematic \cite{st40}.}
       \label{fig:st40}
 \end{figure}
@@ -679,7 +685,7 @@ Renaissance Fusion is promising a new approach to fusion technology with innovat
 \noindent The company also focuses on the use of high-temperature superconductors (HTS) to generate the strong magnetic fields needed for effective plasma confinement. Traditional HTS manufacturing involves complex steps like producing tapes or cables, but Renaissance Fusion skips these steps, directly depositing and patterning HTS on large surfaces. This approach could make HTS more cost-effective, which is crucial for compact fusion reactors. A 4x increase in magnetic field strength reduces the reactor size by 256x, allowing for smaller, more efficient fusion devices.
 Another innovation is the use of thick, flowing liquid lithium walls to manage neutron energy and heat in the reactor. These walls absorb 99.99~\% of neutron energy, preventing damage to solid materials and reducing radioactive contamination. The liquid also acts as a coolant, transferring heat to turbines for electricity generation, and it aids in tritium breeding, which is necessary for fuel production. With these innovations, Renaissance Fusion is addressing key challenges in fusion energy, aiming to make reactors smaller, cheaper, and more efficient.
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{RF.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{RF.png}
   \centering
   \caption{The three main conceptual aspects of the Renaissance Fusion design \cite{renfusion_technology_2024}.}
   \label{fig:rf}
@@ -725,13 +731,13 @@ The ITER first wall is divided into blanket modules with different design heat-f
   \centering
   \begin{minipage}{0.70\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{mapa_load.jpg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{mapa_load.jpg}
       \caption{Distribution of ITER blanket modules and first-wall heat-flux design categories; black regions indicate ports and openings \cite{Mitteau2010}.}
       \label{fig:mapatoku1}
   \end{minipage}\hfill
   \begin{minipage}{0.25\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{profil_load.jpg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{profil_load.jpg}
       \caption{Representative steady-state design heat flux for ITER first-wall panels \cite{Merola2014-zi}.}
       \label{fig:mapatoku2}
   \end{minipage}
@@ -741,7 +747,7 @@ DEMO is expected to operate with a substantially larger fraction of the fusion p
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=10.4cm]{DEMO_load.png}
+  \includegraphics[width=10.4cm,keepaspectratio,max width=\linewidth]{DEMO_load.png}
   \caption{Calculated radiative heat-load distributions in a DEMO cross-section for two radiation-source assumptions \cite{Wenninger_2017}.}
   \label{fig:mapatoku3}
 \end{figure}
@@ -757,13 +763,13 @@ Figure~\ref{fig:mapatoku4} summarizes representative magnitudes and time scales 
   \centering
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=.79\linewidth]{Thermal-loads-on-the-divertor.png}
+      \includegraphics[width=.79\linewidth,keepaspectratio,max width=\linewidth]{Thermal-loads-on-the-divertor.png}
       \caption{Representative thermal loads on the ITER divertor \cite{Loarte2003-zo,Li2019}.}
       \label{fig:mapatoku4}
   \end{minipage}\hfill
   \begin{minipage}{0.45\textwidth}
       \centering
-      \includegraphics[width=.79\linewidth]{div_load.png}
+      \includegraphics[width=.79\linewidth,keepaspectratio,max width=\linewidth]{div_load.png}
       \caption{Calculated thermal response of an ITER divertor surface during a 1~ms ELM \cite{Hassanein2021-cg}.}
       \label{fig:mapatoku5}
   \end{minipage}
@@ -790,7 +796,7 @@ As the design of W7-X is very irregular, each heat shield has a bit different co
 In general, the water mass flow through the cooling pipe is approximately 0.4--1~kg/s, the expected dT for the 250~kW/m$^2$ design load is 15--30~$^\circ$C per each heat shield \cite{Dhard2017}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=\linewidth]{Panorama-view-into-the-W7-X-plasma-vessel-from-W7-X-module-4-showing-the-installed_W640.jpg}
+  \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{Panorama-view-into-the-W7-X-plasma-vessel-from-W7-X-module-4-showing-the-installed_W640.jpg}
   \centering
   \caption{View into W7-X plasma vessel from module 4, showing the installed plasma facing components \cite{Dhard2020}.}
   \label{fig:w7xpohled}
@@ -809,7 +815,7 @@ The selected W7-X pulse 20230209.019 shows that the majority of incoming ECRH he
 The closer the curves are to each other, the smaller the convective loads are.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{zaznam_vykonu.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{zaznam_vykonu.png}
   \centering
   \caption{W7-X power measurement during the pulse \cite{Grulke2024}.}
   \label{fig:w7xzaznam}
@@ -830,7 +836,7 @@ Setting the FW surfaces as thin 2D shell elements and emissivities $\epsilon$ to
 where $q$ is the net radiative heat flux, $\sigma$ is the Stefan--Boltzmann constant, $\epsilon$ is the assumed surface emissivity and $T_{\mathrm{plasma}}$ and $T_{\mathrm{FW}}$ are the equivalent radiating-surface and first-wall absolute temperatures, respectively.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{image6.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{image6.png}
   \centering
   \caption{Last magnetic surface and the first wall shell 2D elements of Abschirmhaus HM 31/40.}
   \label{fig:radiace}
@@ -842,7 +848,7 @@ where $q$ is the net radiative heat flux, $\sigma$ is the Stefan--Boltzmann cons
 This simplified method of heat flux profile calculation is helpful in the heat load evaluation and the design of plasma facing components.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{image9.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{image9.png}
   \centering
   \caption{W7-X cross section heat load profile.}
   \label{fig:w7xtokprofil}
@@ -855,7 +861,7 @@ An example of convective load observed on the baffle is shown in Figure \ref{fig
 Heat flux reached up to 1~MW/m$^2$, approximately ten times larger than the heat shield's radiative load. This significant disparity underscores the dominance of convective heat transfer in certain regions of the reactor, particularly in areas exposed to direct plasma interaction. The baffle, designed to manage and redirect plasma flows, experiences intense localized heating due to the high-energy particles and turbulent plasma behavior in its area. 
 
 \begin{figure}[!htbp]
-  \includegraphics[width=\linewidth]{convective_load.png}
+  \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{convective_load.png}
   \centering
   \caption{Comparison of surface temperature and heat load patterns for the different baffle designs as used in OP1.2b and OP2.1 experiment campaigns.}
   \label{fig:baffle}
@@ -870,7 +876,7 @@ In the case of empty vessel with no plasma or NBI beam/diagnostic testing, the b
 Figure \ref{fig:nbi_port} shows the interaction of NBI beam with port of its origin and the beam dump area.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{nbi_sam.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{nbi_sam.png}
   \centering
   \caption{Solution of NBI simulation in BEAMS3D. Model geometry includes port interaction (left) and the beam dump area (right) \cite{Lazerson2021}.}
   \label{fig:nbi_port}
@@ -883,7 +889,7 @@ Beam dump area heat shields are under the highest heat load in the device.
 ECRH heating source also creates an area of increased heat flux on the first wall, a specially designed ECRH reflector tiles are installed on W7-X for this purpose \cite{olive-leriche2024}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=11cm]{novy_profil.png}
+  \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{novy_profil.png}
   \centering
   \caption{W7-X NBI Beam dump area heat load. Sources s78 are shifted in a downward direction from the nominal position to include assembly imperfections.}
   \label{fig:nbi_dump}
@@ -901,13 +907,13 @@ The heat flux profile with an average value of 12~MW/m$^2$ per plasma facing gra
   \centering
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{load.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{load.png}
       \caption{Heat flux load \cite{Dublin_vojta}.}
       \label{fig:nbi_tile1}
   \end{minipage}\hfill
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{bend.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{bend.png}
       \caption{Structural deformation (50x)\cite{Dublin_vojta}}
       \label{fig:nbi_tile2}
   \end{minipage}
@@ -919,7 +925,7 @@ As a result of thermal expansion, "the bending effect" is observed (Figure \ref{
 This mechanical stress can lead to damage of the NBI targeted tile in a short period of heat load.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=\linewidth]{image1.png}
+  \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{image1.png}
   \centering
   \caption{Temperature profile of the W7-X NBI beam dump graphite tile after being targeted for 1.5 s by the NBI heat load \cite{Dublin_vojta}.}
   \label{fig:nbi_tile3}
@@ -953,13 +959,13 @@ The study involves numerical simulations examining the effects of twisted tape i
   \centering
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{swirl_tube_geom.jpeg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{swirl_tube_geom.jpeg}
       \caption{Divertor vertical target geometry, ITER.}
       \label{fig:ST_1}
   \end{minipage}\hfill
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{st_tape.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{st_tape.png}
       \caption{Swirl tube geometry.}
       \label{fig:ST_2}
   \end{minipage}
@@ -982,13 +988,13 @@ The term "vapotron" refers to a finned water-cooled channel in which the geometr
   \centering
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{iter_cooling.jpg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{iter_cooling.jpg}
       \caption{ITER first wall module cooling, the hypervapotron channel \cite{Hirai2016}.}
       \label{fig:hypervapotron1}
   \end{minipage}\hfill
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{hypervapo.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{hypervapo.png}
       \caption{Hypervapotron geometry \cite{Smolk2023}.}
       \label{fig:hypervapotron2}
   \end{minipage}
@@ -1008,12 +1014,12 @@ One promising technique is the addition of ice particulates to the cooling water
   \centering
   \begin{subfigure}{0.45\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{alternative_HF1.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{alternative_HF1.png}
       \caption{Various systems for impinging planar jetcooling: (a) a free jet on a flat surface. (b) a confinedjet on a curved surface \cite{Inoue2000}.}
   \end{subfigure}\hfill
   \begin{subfigure}{0.4\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{alternative_HF2.png}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{alternative_HF2.png}
       \caption{Schematic view of a screw tube and heating condition \cite{Ezato2005}.}
   \end{subfigure}
   \caption{Alternative high-heat-flux cooling geometries: jet impingement (left) and screw tube (right).}
@@ -1050,7 +1056,7 @@ Beyond this point, the cooling surface experiences a rapid increase in temperatu
 Understanding the Nukiyama curve is crucial for designing and optimizing cooling systems in high-heat-flux applications, such as nuclear reactors, where managing heat flux and preventing surface overheating are essential for safe and efficient operation. 
 The curve provides insights into boiling heat transfer mechanisms and guides the development of advanced cooling strategies to enhance thermal management.
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{nukiyama_ref.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{nukiyama_ref.png}
   \centering
   \caption{Nukiyama boiling curve \cite{Leong2017-ag}}
   \label{fig:nuk}
@@ -1188,7 +1194,7 @@ Numerical studies allow the simulation of various scenarios that may be challeng
 There are various numerical approaches to solve the porous media domain applied in the mentioned literature overview such as ANSYS CFX \cite{Ranut2015,Gong2018},ANSYS Fluent, \cite{Nowak2016,Zhang2020}, COMSOL \cite{Iasiello2017}, MERLOT \cite{Raffray2003} or their own code \cite{Kang2019,Vijay2015}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=9cm]{exp_set.jpg}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{exp_set.jpg}
   \centering
   \caption{Schematic of a typical experimental setup \cite{Jiang2004}.
   }
@@ -1215,7 +1221,7 @@ A detailed microscopy analysis is needed to estimate the thermohydraulic behavio
 The basic classification of porous materials, which has a major influence on their behaviour in terms of permeability of the flowing fluid through the material.
 The definitions of the elementary measures "pore, strut, node and cell" are defined in Figure \ref{fig:openclosed}(b).
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{open_closed.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{open_closed.png}
   \centering
   \caption{Closed (a) vs open (b) cell structure \cite{Yang2021}.
   }
@@ -1251,13 +1257,13 @@ An example of materials with variable PPI dimensions are shown in Figure \ref{fi
   \centering
   \begin{minipage}{0.6\textwidth}
       \centering
-      \includegraphics[height=5cm]{ppi_.png}
+      \includegraphics[height=5cm,keepaspectratio,max width=\linewidth]{ppi_.png}
       \caption{An example of various PPI materials \cite{Chen2021}.}
       \label{fig:ppi}
   \end{minipage}\hfill
   \begin{minipage}{0.4\textwidth}
       \centering
-      \includegraphics[height=4cm]{tortuosity.png}
+      \includegraphics[height=4cm,keepaspectratio,max width=\linewidth]{tortuosity.png}
       \caption{A 2D illustration of a tortuous path through a porous network \cite{Cooper2014}.}
       \label{fig:tort}
   \end{minipage}
@@ -1305,10 +1311,10 @@ Experimental research in the following parts of this thesis is performed on a se
   \node[draw, rectangle, minimum width=3cm, minimum height=1cm, align=center] (block4) at (12, 4) {Powder metallurgy};
   
   % Define the coordinates of the lower blocks (for image placeholders)
-  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img1) at (0, 0) {\includegraphics[width=3cm, height=3cm, clip]{structure_2.png}};
-  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img2) at (4, 0) {\includegraphics[width=3cm, height=3cm, clip]{structure_1.png}};
-  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img3) at (8, 0) {\includegraphics[width=3cm, height=3cm, clip]{structure_3.png}};
-  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img4) at (12, 0) {\includegraphics[width=3cm, height=3cm, clip]{structure_4.png}};
+  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img1) at (0, 0) {\includegraphics[width=3cm, height=3cm, clip,keepaspectratio,max width=\linewidth]{structure_2.png}};
+  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img2) at (4, 0) {\includegraphics[width=3cm, height=3cm, clip,keepaspectratio,max width=\linewidth]{structure_1.png}};
+  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img3) at (8, 0) {\includegraphics[width=3cm, height=3cm, clip,keepaspectratio,max width=\linewidth]{structure_3.png}};
+  \node[draw, rectangle, minimum width=3cm, minimum height=3cm, align=center] (img4) at (12, 0) {\includegraphics[width=3cm, height=3cm, clip,keepaspectratio,max width=\linewidth]{structure_4.png}};
   
   % Draw arrow between the first upper block and the third lower block
   \draw[-, thick] (block1.south) -- (img1.north);
@@ -1350,7 +1356,7 @@ The gas bubbles, mixed with the molten metal, rise to the surface and solidify t
 To enhance stability and foam quality, solid stabilizing particles such as Ca, SiC, Si3N4, Al2O3, TiB2, and fly ash are added in small volumes. The foam can undergo two main coarsening mechanisms: disproportionation, where gas pressure differences cause diffusion through cell walls leading to larger average cell size, and coalescence, where bubbles merge to form larger bubbles, potentially causing foam collapse if the coalescence rate is high.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{vyroba_1.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{vyroba_1.png}
   \centering
   \caption{Diagram of metal gas injection techniques \cite{Hassan2024}.}
   \label{fig:vyroba_1}
@@ -1366,7 +1372,7 @@ The general decomposition reactions for hydrides and carbonates release hydrogen
 Figure \ref{fig:vyroba_2} illustrates the schematic of the manufacturing process of ALPORAS.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{vyroba_2.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{vyroba_2.png}
   \centering
   \caption{Diagram of the Manufacturing Process of ALPORAS \cite{Miyoshi}.}
   \label{fig:vyroba_2}
@@ -1379,13 +1385,13 @@ The space holder or infiltration method for creating metallic foam involves intr
   \centering
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[height=3cm]{vyroba_3.png}
+      \includegraphics[height=3cm,keepaspectratio,max width=\linewidth]{vyroba_3.png}
       \caption{The wire space holder \cite{Jiang2014}.}
       \label{fig:vyroba_3}
   \end{minipage}\hfill
   \begin{minipage}{0.5\textwidth}
       \centering
-      \includegraphics[height=4cm]{vyroba_4.png}
+      \includegraphics[height=4cm,keepaspectratio,max width=\linewidth]{vyroba_4.png}
       \caption{The investment casting process \cite{Cooper2014}.}
       \label{fig:vyroba_4}
   \end{minipage}
@@ -1405,7 +1411,7 @@ Unlike the liquid melt route, an alternative method for fabricating metallic foa
 An example of this method applied to copper foam manufacturing is shown in Figure \ref{fig:vyroba_5}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{manufacturing_1.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{manufacturing_1.png}
   \centering
   \caption{Schematic of the process for manufacturing porous copper \cite{Zhou2013}.
   }
@@ -1422,13 +1428,13 @@ The technique diagram is shown in Figure \ref{fig:vyroba_7}
   \centering
   \begin{minipage}{0.6\textwidth}
       \centering
-      \includegraphics[height=4cm]{vyroba_6.png}
+      \includegraphics[height=4cm,keepaspectratio,max width=\linewidth]{vyroba_6.png}
       \caption{The space holder method \cite{Goodall2014}.}
       \label{fig:vyroba_6}
   \end{minipage}\hfill
   \begin{minipage}{0.4\textwidth}
       \centering
-      \includegraphics[height=5cm]{vyroba_7.png}
+      \includegraphics[height=5cm,keepaspectratio,max width=\linewidth]{vyroba_7.png}
       \caption{The gas entrapment technique \cite{Banhart2001}.}
       \label{fig:vyroba_7}
   \end{minipage}
@@ -1439,7 +1445,7 @@ The technique diagram is shown in Figure \ref{fig:vyroba_7}
 \noindent Electrochemical Deposition (Metal Ion Solution) is a technique used to produce metallic foam, leveraging principles similar to vapor deposition and investment casting. This method begins with a polymeric foam, which serves as the cathode electrode in an electrochemical cell, while a metal anode electrode dissolves and deposits metal onto the foam. The polymeric foam, which must be made conductive through electroless plating or a thin conductive layer, then undergoes electroplating to form a metallic layer. After the polymer is removed through heat treatment, the metal foam is sintered to achieve the final porous structure. Unlike solid frameworks from investment casting, this process creates a hollow framework. Figure \ref{fig:vyroba_8} shows the diagram of metal ion solution manufacturing method \cite{Banhart2001}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=7cm]{vyroba_8.png}
+  \includegraphics[width=7cm,keepaspectratio,max width=\linewidth]{vyroba_8.png}
   \centering
   \caption{Schematic of electrochemical technique for production of metallic foam \cite{Hassan2024}.
   }
@@ -1522,19 +1528,19 @@ By employing this geometry, the behavior of fluid flow under different regimes, 
   \centering
   \begin{minipage}[b]{0.3\textwidth}
       \centering
-      \includegraphics[height=4cm, trim= 0 2 0 0, clip]{struktura_peny3.png}
+      \includegraphics[height=4cm, trim= 0 2 0 0, clip,keepaspectratio,max width=\linewidth]{struktura_peny3.png}
       \caption*{RUC for foam structure \cite{GFourie2002}.}
   \end{minipage}
   \hfill
   \begin{minipage}[b]{0.3\textwidth}
       \centering
-      \includegraphics[width=\textwidth]{struktura_peny1.png}
+      \includegraphics[width=\textwidth,keepaspectratio,max width=\linewidth]{struktura_peny1.png}
       \caption*{RUC for foam structure \cite{DuPlessis1994}.}
   \end{minipage}
   \hfill
   \begin{minipage}[b]{0.35\textwidth}
       \centering
-      \includegraphics[width=\textwidth]{struktura_peny2.png}
+      \includegraphics[width=\textwidth,keepaspectratio,max width=\linewidth]{struktura_peny2.png}
       \caption*{RUC for granular structure \cite{DuPlessis1988}.}
   \end{minipage}
   \caption{Cubic representative unit cells [RUC].}
@@ -1560,19 +1566,19 @@ For the CFD simulations the commercial software ANSYS CFX 13.0 was used.
   \centering
   \begin{minipage}[b]{0.2\textwidth}
       \centering
-      \includegraphics[height=5cm, trim= 0 2 0 0, clip]{fotka_vzorku.png}
+      \includegraphics[height=5cm, trim= 0 2 0 0, clip,keepaspectratio,max width=\linewidth]{fotka_vzorku.png}
       \caption*{Al foam}
   \end{minipage}
   \hfill
   \begin{minipage}[b]{0.3\textwidth}
       \centering
-      \includegraphics[width=\textwidth]{detail_skenu.png}
+      \includegraphics[width=\textwidth,keepaspectratio,max width=\linewidth]{detail_skenu.png}
       \caption*{scanned structure}
   \end{minipage}
   \hfill
   \begin{minipage}[b]{0.45\textwidth}
       \centering
-      \includegraphics[width=\textwidth]{sit.png}
+      \includegraphics[width=\textwidth,keepaspectratio,max width=\linewidth]{sit.png}
       \caption*{mesh detail}
   \end{minipage}
   \caption{Porous structure (30 PPI) scanned by $\mu$CT and meshed for the CFD analysis \cite{Ranut2014}.}
@@ -1583,7 +1589,7 @@ For the CFD simulations the commercial software ANSYS CFX 13.0 was used.
 Heat transfer coefficients increase with pore density. The study demonstrates that the thermal conductivity of the foam is mainly influenced by the solid ligaments, with the fluid phase contributing only marginally.
 The results validate the use of µ-CT coupled with CFD for accurately simulating and characterizing open-cell metal foams. These findings contribute to better design strategies for heat transfer devices, offering a balance between enhanced performance and pressure loss. The method can be applied to other porous materials for broader engineering applications​
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{vysledky_CFD_CT.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{vysledky_CFD_CT.png}
   \centering
   \caption{Visualization of the resulting velocity contours inside the 30 PPI foam \cite{Ranut2014}.}
 \end{figure}
@@ -1616,11 +1622,11 @@ Another approach is the Eulerian model, simulating each vapour bubble as a separ
   \centering
   \begin{minipage}{0.45\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{hypervapo_vys2.jpg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{hypervapo_vys2.jpg}
   \end{minipage}\hfill
   \begin{minipage}{0.4\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{hypervapo_vys1.jpg}
+      \includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{hypervapo_vys1.jpg}
   \end{minipage}
   \caption{Numerical results: vapour volume fraction profile (left) and temperature profile (right), heat flux 4~MW/m$^2$, inlet water: 50~$^\circ$C, 6~bar, 4~m/s \cite{Smolk2023}.}
   \label{fig:hypervapotron3}
@@ -1632,7 +1638,7 @@ There is only a limited number of available experimental data (operating in the 
 Figure \ref{fig:hypervapotron4} shows the comparison of various CFD solvers for the same case of hypervapotron subcooled boiling at variable heat flux conditions and the experimental data for validation.
 The latest calculation performed in ANSYS Fluent 23.1 successfully simulated how the vapour bubbles join to create a continuous layer of vapour, insulating the incoming heat flux and resulting in the boiling crisis (the critical heat flux, CHF).
 \begin{figure}[!htbp]
-  \includegraphics[width=11cm]{hypervapo_vysledky.png}
+  \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{hypervapo_vysledky.png}
   \centering
   \caption{ Experimental and numerical results, variable heat flux, inlet water: 50~$^\circ$C, 6~bar, 4~m/s \cite{Smolk2023}. Experimental validation data taken from Ciric \cite{Ciric}.}
   \label{fig:hypervapotron4}
@@ -1647,7 +1653,7 @@ An experimental study was performed to observe and describe if the Nukiyama curv
 Figure \ref{fig:leid1} shows the similar presence of the insulating vapour layer in both the Leidenfrost effect (a) and the boiling crisis (b) \cite{LEIDENFROST19661153}.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=8cm]{porovnani_kapky.png}
+  \includegraphics[width=8cm,keepaspectratio,max width=\linewidth]{porovnani_kapky.png}
   \centering
   \caption{a) the Leidenfrost effect b) boiling crisis in cooling channel \cite{Smolik2025} }
   \label{fig:leid1}
@@ -1668,7 +1674,7 @@ In order to simplify the calculation method, the droplet shape was simplified to
 Those simplifications can be implemented, since the overall shape of the resulting boiling curve is the research focus, not the absolute values.
 
 \begin{figure}[H]
-  \includegraphics[width=10.0cm]{nukiyama_vlastni.png}
+  \includegraphics[width=10.0cm,keepaspectratio,max width=\linewidth]{nukiyama_vlastni.png}
   \centering
   \caption{Nukiyama boiling curve observed on the Leidenfrost effect \cite{Smolik2025}.}
   \label{fig:leid3}
@@ -1694,7 +1700,7 @@ Porosity was previously defined as the ratio of the volume of voids to the total
 A set of geometries with different porosity values was created to evaluate the effect of porosity on the pressure drop in the porous zone.
 Figure \ref{fig:grid_cfd_2} shows the $8\times8\times8$~mm sample of the porous microstructure with a variable porosity ranging from 4.3 up to 95.4~\%, which was used for the CFD analysis.
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{grid_cfd_2.jpg}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{grid_cfd_2.jpg}
   \centering
   \caption{Geometry with variable porosity used for CFD analysis.}
   \label{fig:grid_cfd_2}
@@ -1705,7 +1711,7 @@ Figure \ref{fig:grid_cfd_2} shows the $8\times8\times8$~mm sample of the porous 
 Figure \ref{fig:grid_cfd_3} shows the $8\times8\times8$~mm sample of the porous microstructure with a variable tortuosity ranging from 1.0 up to 2.0, which was used for the CFD analysis.
 The tortuosity parameter was defined as the ratio of the actual flow path length to the straight-line distance between the inlet and outlet of the porous zone, expressed by Equation~\eqref{eq:path-tortuosity} and illustrated in Figure~\ref{fig:tort}.
 \begin{figure}[!htbp]
-  \includegraphics[width=10cm]{grid_cfd_3.jpg}
+  \includegraphics[width=10cm,keepaspectratio,max width=\linewidth]{grid_cfd_3.jpg}
   \centering
   \caption{Geometry with variable tortuosity used for CFD analysis.}
   \label{fig:grid_cfd_3}
@@ -1742,7 +1748,7 @@ The inlet boundary condition is set as a velocity inlet, while the outlet is def
 The fluid used in the simulation is water at room temperature, with properties defined according to standard conditions.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{grid_cfd_1.jpg}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{grid_cfd_1.jpg}
   \centering
   \caption{CFD analysis setup.}
   \label{fig:grid_cfd_setup}
@@ -1786,7 +1792,7 @@ Figure~\ref{fig:grid_mesh_prehled} compares three mesh resolutions near the poro
             width=\linewidth,
             trim={0 0 7cm 0},
             clip
-        ]{gridmesh_B.png}
+        ,keepaspectratio,max width=\linewidth]{gridmesh_B.png}
         \caption{250k cells mesh}
         \label{fig:grid_mesh_vybrana_b}
     \end{subfigure}
@@ -1797,7 +1803,7 @@ Figure~\ref{fig:grid_mesh_prehled} compares three mesh resolutions near the poro
             width=\linewidth,
             trim={0 0 7cm 0},
             clip
-        ]{gridmesh_A.png}
+        ,keepaspectratio,max width=\linewidth]{gridmesh_A.png}
         \caption{1M cells mesh}
         \label{fig:grid_mesh_vybrana_a}
     \end{subfigure}
@@ -1808,7 +1814,7 @@ Figure~\ref{fig:grid_mesh_prehled} compares three mesh resolutions near the poro
             width=\linewidth,
             trim={0 0 7cm 0},
             clip
-        ]{gridmesh_C.png}
+        ,keepaspectratio,max width=\linewidth]{gridmesh_C.png}
         \caption{5M cells mesh}
         \label{fig:grid_mesh_vybrana_c}
     \end{subfigure}
@@ -1822,7 +1828,7 @@ The mesh settings resulting in a total number of cells of 2 million provide a st
 This mesh refinement level was selected for the subsequent CFD analysis.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{graf_sa_grid.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{graf_sa_grid.png}
   \centering
   \caption{Mesh sensitivity analysis results.}
   \label{fig:grid_mesh_vybrana_sit_a}
@@ -1837,14 +1843,14 @@ Both shown figures provide a detailed view of the mesh structure, highlighting t
 The mesh consist of polyhedra type cells and prismatic cells in the inflation layers on walls.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_mesh_vybrana_a.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_mesh_vybrana_a.png}
   \centering
   \caption{A cross section of the selected mesh for the CFD analysis.}
   \label{fig:grid_mesh_vybrana_a22}
 \end{figure}
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_mesh_vybrana_b.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_mesh_vybrana_b.png}
   \centering
   \caption{View along the flow direction of the selected mesh.}
   \label{fig:grid_mesh_vybrana_a33}
@@ -1857,7 +1863,7 @@ During the solution process, the convergence of the residuals was monitored to e
 The porous samples were simulated under various inlet velocity conditions, because both the linear and quadratic terms in the momentum equation are being examined in this study.
 Since the parametric study consist of 35 different geometry cases, all solved on variable inlet velocity, the convergence of the residuals was evaluated for each case to ensure that the solution was accurate and reliable.
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{rezidua_grid.jpg}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{rezidua_grid.jpg}
   \centering
   \caption{Residuals during the solution process.}
   \label{fig:grid_mesh_vybrana_a44}
@@ -1868,7 +1874,7 @@ Figure \ref{fig:grid_mesh_vybrana_a55} shows the convergence of the pressure dro
 Based on this analysis, 100 iterations were selected for solution of all geometry cases.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{convergence_grid_dp.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{convergence_grid_dp.png}
   \centering
   \caption{Convergence of the pressure drop during the solution process.}
   \label{fig:grid_mesh_vybrana_a55}
@@ -1880,7 +1886,7 @@ Based on this analysis, 100 iterations were selected for solution of all geometr
 Figure \ref{fig:grid_mesh_vybrana_a66} shows the pressure distribution in the porous zone for the De variant.
 Major part of the pressure drop occurs in the porous zone, where the flow is obstructed by the solid struts of the microstructure.
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_pres_pole.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_pres_pole.png}
   \centering
   \caption{Pressure distribution in the porous zone for the De variant.}
   \label{fig:grid_mesh_vybrana_a66}
@@ -1889,14 +1895,14 @@ Figure \ref{fig:grid_mesh_vybrana_a77} shows the velocity distribution in the po
 Flow patterns are complex, but periodic, with regions of high velocity in the narrow channels between the solid struts.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_vel_pole.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_vel_pole.png}
   \centering
   \caption{Velocity distribution in the porous zone for the De variant.}
   \label{fig:grid_mesh_vybrana_a77}
 \end{figure}
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_line.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_line.png}
   \centering
   \caption{A line created to evaluate the velocity and pressure distribution along the flow direction.}
   \label{fig:grid_mesh_vybrana_a88}
@@ -1907,14 +1913,14 @@ The goal of this result evaluation is to examine if the geometry region is CFD m
 Both the pressure drop and velocity profile show a periodic behavior, indicating that the flow is fully developed in the porous zone and that the geometry region is sufficient for accurate simulation results.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_press.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_press.png}
   \centering
   \caption{Pressure drop along the flow direction in the porous zone for the De variant.}
   \label{fig:grid_mesh_vybrana_a99}
 \end{figure}
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{grid_vel.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{grid_vel.png}
   \centering
   \caption{Velocity profile along the flow direction in the porous zone for the De variant.}
   \label{fig:grid_mesh_vybrana_a100}
@@ -1929,7 +1935,7 @@ The numerical model was validated by comparing the CFD simulation results with e
 Figure~\ref{fig:grid_mesh_vybrana_a1002} shows the two reference samples, Ba and Da. Both were manufactured by high-resolution 3D printing and measured $40\times40\times15$~mm.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=7.5cm]{foto_vzorku_k_validaci.jpeg}
+  \includegraphics[width=7.5cm,keepaspectratio,max width=\linewidth]{foto_vzorku_k_validaci.jpeg}
   \centering
   \caption{3D-printed samples Ba (left) and Da (right).}
   \label{fig:grid_mesh_vybrana_a1002}
@@ -1938,7 +1944,7 @@ Figure~\ref{fig:grid_mesh_vybrana_a1002} shows the two reference samples, Ba and
 Figure~\ref{fig:grid_mesh_vybrana_a1001} compares the measured and calculated pressure drops across each sample.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=12cm]{graf_validace_grid.png}
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{graf_validace_grid.png}
   \centering
   \caption{Validation of the CFD model, samples Ba and Da.}
   \label{fig:grid_mesh_vybrana_a1001}
@@ -1952,7 +1958,7 @@ The comparison between the experimental measurements and the CFD predictions dem
 The parametric study results show the relationship between porosity, tortuosity, and pressure drop. The goal is to evaluate the influence of these parameters on the pressure drop in the porous zone and to create a predictive equation.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{gr_tor1.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor1.png}
   \centering
   \caption{Resulting pressure drop characteristics, Tortuosity = 1}
   \label{fig:gr_tor1}
@@ -1983,7 +1989,7 @@ where $\mu$ is the dynamic viscosity of the fluid, $\rho$ is the fluid density, 
 For each tortuosity level, the calculated pressure drop values are shown as discrete markers, while the solid curves represent the fitted Darcy--Forchheimer model. Although the fitting procedure was performed in linear coordinates, both axes are displayed on a logarithmic scale to improve the visualization of data spanning several orders of magnitude. The results demonstrate a monotonic increase in pressure drop with increasing superficial velocity for all investigated structures. At a given velocity, the pressure drop decreases systematically with increasing porosity, reflecting the lower hydraulic resistance associated with more open porous media.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{gr_tor2.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor2.png}
   \centering
   \caption{Resulting pressure drop characteristics, Tortuosity = 2}
   \label{fig:gr_tor2}
@@ -2029,7 +2035,7 @@ coefficient, which increases for more tortuous and less porous structures.
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=11cm]{gr_perm.png}
+    \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{gr_perm.png}
     \caption{Permeability obtained for the investigated porous geometries as a
     function of porosity and tortuosity.}
     \label{fig:gr_perm}
@@ -2039,7 +2045,7 @@ coefficient, which increases for more tortuous and less porous structures.
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=11cm]{gr_forch_coeff.png}
+    \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{gr_forch_coeff.png}
     \caption{Forchheimer coefficient obtained for the investigated porous
     geometries as a function of porosity and tortuosity.}
     \label{fig:gr_forch}
@@ -2073,7 +2079,7 @@ The three-dimensional representations provide a comprehensive overview of the co
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=11cm]{gr_perm_3d.png}
+    \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{gr_perm_3d.png}
     \caption{Three-dimensional representation of permeability as a function of
     porosity and tortuosity.}
     \label{fig:gr_perm_3d}
@@ -2081,7 +2087,7 @@ The three-dimensional representations provide a comprehensive overview of the co
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=11cm]{gr_forch_coeff_3d.png}
+    \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{gr_forch_coeff_3d.png}
     \caption{Three-dimensional representation of the Forchheimer coefficient
     as a function of porosity and tortuosity.}
     \label{fig:gr_forch_3d}
@@ -2213,7 +2219,7 @@ in Figures~\ref{fig:gr_perm_3d_fit} and~\ref{fig:gr_forch_3d_fit}.
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=12.2cm]{perm_FIT.png}
+    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{perm_FIT.png}
     \caption{Power-law fit of permeability as a function of porosity and
     tortuosity.}
     \label{fig:gr_perm_3d_fit}
@@ -2221,7 +2227,7 @@ in Figures~\ref{fig:gr_perm_3d_fit} and~\ref{fig:gr_forch_3d_fit}.
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=12.2cm]{forch_fit.png}
+    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{forch_fit.png}
     \caption{Power-law fit of the Forchheimer coefficient as a function of
     porosity and tortuosity.}
     \label{fig:gr_forch_3d_fit}
@@ -2623,7 +2629,7 @@ Figure~\ref{fig:tealc_scheme} shows the experimental loop. A reservoir and expan
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=0.83\linewidth]{schema_smycky.pdf}
+  \includegraphics[width=0.83\linewidth,keepaspectratio,max width=\linewidth]{schema_smycky.pdf}
   \caption{Schematic of the TEALC experimental loop.}
   \label{fig:tealc_scheme}
 \end{figure}
@@ -2665,7 +2671,7 @@ Figure \ref{fig:pore_detection} shows an example of a processed image with manua
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=0.5\textwidth]{mereni_bety_2.jpg}
+    \includegraphics[width=0.5\textwidth,keepaspectratio,max width=\linewidth]{mereni_bety_2.jpg}
     \caption{Example of manually identified pore boundaries used for pore size evaluation.}
     \label{fig:pore_detection}
 \end{figure}
@@ -2683,7 +2689,7 @@ where $A$ is the pore area expressed in $\mathrm{mm^2}$. The equivalent circular
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=0.7\textwidth]{deq_schema.png}
+    \includegraphics[width=0.7\textwidth,keepaspectratio,max width=\linewidth]{deq_schema.png}
     \caption{Schematic representation of the equivalent circular diameter and Ferret min and max diameters \cite{Qiu2023}.}
     \label{fig:pore_deq}
 \end{figure}
@@ -2692,7 +2698,7 @@ The equivalent circular diameters obtained from all analysed pores were statisti
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=0.95\textwidth]{pory_histogram.png}
+    \includegraphics[width=0.95\textwidth,keepaspectratio,max width=\linewidth]{pory_histogram.png}
     \caption{Histogram of the equivalent circular diameter distribution of the analysed pores.}
     \label{fig:pore_histogram}
 \end{figure}
@@ -2711,6 +2717,7 @@ Images of all samples taken by optical microscopy are shown below in Figures \re
 
 \begin{table}[!htbp]
 \centering
+\setlength{\tabcolsep}{5pt}
 \begin{tabular}{|c|c|c|c|c|}
 \hline
 \textbf{Sample name} & \textbf{Material} & \textbf{Porosity} [\%] & \textbf{Mean $d_{\mathrm{e}}$} [mm] & \textbf{Material $\lambda$} [$\mathrm{W\,m^{-1}\,K^{-1}}$] \\ \hline
@@ -2747,13 +2754,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{A1.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{A1.jpg}
 \caption{Sample A1}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{A2.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{A2.jpg}
 \caption{Sample A2}
 \end{subfigure}
 
@@ -2761,13 +2768,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{A3.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{A3.jpg}
 \caption{Sample A3}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{B1.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{B1.jpg}
 \caption{Sample B1}
 \end{subfigure}
 
@@ -2775,13 +2782,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{B2.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{B2.jpg}
 \caption{Sample B2}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{B3.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{B3.jpg}
 \caption{Sample B3}
 \end{subfigure}
 
@@ -2796,13 +2803,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{C1.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{C1.jpg}
 \caption{Sample C1}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{C2.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{C2.jpg}
 \caption{Sample C2}
 \end{subfigure}
 
@@ -2810,13 +2817,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{C3.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{C3.jpg}
 \caption{Sample C3}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{D1.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{D1.jpg}
 \caption{Sample D1}
 \end{subfigure}
 
@@ -2825,13 +2832,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{D2.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{D2.jpg}
 \caption{Sample D2}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{D3.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{D3.jpg}
 \caption{Sample D3}
 \end{subfigure}
 
@@ -2845,13 +2852,13 @@ The optical micrographs also reveal clear differences between the metallic and c
 \centering
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{E1.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{E1.jpg}
 \caption{Sample E1}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{E2.jpg}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{E2.jpg}
 \caption{Sample E2}
 \end{subfigure}
 
@@ -2870,14 +2877,14 @@ The following section presents the hydraulic performance of the investigated por
 The measured pressure drop as a function of a flow velocity for the investigated porous materials is presented in Figures~\ref{fig:foam_results_A} and \ref{fig:foam_results_B}. Only sets A and B are presented in this section, all results are shown in Appendix~\ref{app:experimental-results}. To facilitate comparison, the results are grouped according to the individual sample sets introduced in the previous section. Each graph contains three specimens manufactured from the same material or using the same production route, allowing the influence of variations in the porous microstructure to be evaluated while minimizing the effect of material composition. The pressure drop characteristics provide the primary experimental dataset used for the subsequent determination of permeability and the Forchheimer coefficient.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{group_A_pressure_drop_velocity.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{group_A_pressure_drop_velocity.png}
   \centering
   \caption{Pressure drop across the porous zone for the sample set A.}
   \label{fig:foam_results_A}
 \end{figure}
 
 \begin{figure}[!htbp]
-  \includegraphics[width=13cm]{group_B_pressure_drop_velocity.png}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{group_B_pressure_drop_velocity.png}
   \centering
   \caption{Pressure drop across the porous zone for the sample set B.}
   \label{fig:foam_results_B}
@@ -3107,7 +3114,7 @@ The obtained results demonstrate clear differences in hydraulic resistance among
 
 The hydraulic behaviour of porous materials is commonly described by the coefficients $A$ and $B$ of the Darcy--Forchheimer equation, representing the viscous and inertial contributions to the overall pressure loss. In an attempt to identify relationships between the hydraulic response and the measured microstructural properties, the fitted coefficients were compared with porosity measured by helium pycnometry and mean equivalent pore diameter $d_e$ obtained from optical micrographs. Since the investigated materials exhibit substantially different pore morphologies, the samples were divided into two groups. The first group consisted of metallic foams (Cu and Sn), while the second included ceramic and polymer foams (Al$_2$O$_3$, ZrO$_2$ and polyurethane), which share a similar cellular morphology but differ from metallic foams in their manufacturing process and internal structure.
 \begin{figure}[!htbp]
-  \includegraphics[width=13.2cm]{korelace_porozita.png}
+  \includegraphics[width=13.2cm,keepaspectratio,max width=\linewidth]{korelace_porozita.png}
   \centering
   \caption{Dependence of the inertial coefficient $B$ on the porosity.}
   \label{fig:B_porosity}
@@ -3116,7 +3123,7 @@ The hydraulic behaviour of porous materials is commonly described by the coeffic
 Figure~\ref{fig:B_porosity} compares the inertial coefficient $B$ with the measured porosity. Although a slight trend can be observed within individual material groups, the overall correlation remains weak. Samples possessing nearly identical porosity frequently exhibit significantly different values of the pressure-loss coefficient. This indicates that porosity alone cannot adequately describe the hydraulic resistance of open-cell porous materials. While porosity determines the overall void fraction available for the flow, it does not capture the internal topology of the pore network, such as pore interconnections, constrictions or tortuosity, which strongly influence the flow field.
 
 \begin{figure}[!htbp]
-  \includegraphics[width=14cm]{korelace_de.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{korelace_de.png}
   \centering
   \caption{Dependence of the inertial coefficient $B$ on the average equivalent pore diameter.}
   \label{fig:B_de}
@@ -3145,7 +3152,7 @@ The reconstructed geometry represents a separate specimen of the same type of co
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.8\linewidth]{spojeni_vzorku_exp.png}
+\includegraphics[width=0.8\linewidth,keepaspectratio,max width=\linewidth]{spojeni_vzorku_exp.png}
 \caption{Sample used for the experimental measurements}
 \label{fig:exp_samples_spojeni}
 \end{figure}
@@ -3163,13 +3170,13 @@ Since the scanned geometry represents only a small portion of the entire sample,
 \centering
 \begin{subfigure}{0.47\textwidth}
 \centering
-\includegraphics[width=\linewidth]{geometrie_ct_1.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{geometrie_ct_1.png}
 \caption{Raw microCT geometry scan}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.47\textwidth}
 \centering
-\includegraphics[width=\linewidth]{geometrie_ct_2.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{geometrie_ct_2.png}
 \caption{Processed geometry for CFD simulation}
 \end{subfigure}
 \caption{Porous material samples scanned by microCT}
@@ -3185,7 +3192,7 @@ Channel wall (WALL\_mid) and porous foam walls (WALL\_foam) are defined as separ
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{celek_1.jpg}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{celek_1.jpg}
 \caption{CFD domain solved in ANSYS Fluent 2025 R2}
 \label{fig:vypoc_geom}
 \end{figure}
@@ -3251,7 +3258,7 @@ The distribution applies to the plotted inlet velocity of $0.26~\mathrm{m\,s^{-1
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{distribuce_Yplusu.png}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{distribuce_Yplusu.png}
 \caption{$y^+$ distribution on porous foam walls, $v_{inlet} = 0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:yplus_distribuce}
 \end{figure}
@@ -3261,7 +3268,7 @@ The resulting pressure profile along Line A is shown in Figure \ref{fig:line_a_d
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{celek_2.jpg}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{celek_2.jpg}
 \caption{Line A used for result evaluation}
 \label{fig:line_a}
 \end{figure}
@@ -3272,7 +3279,7 @@ Based on this observation, the pressure drop between inlet and outlet divided by
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{graf_DP_vzorku.png}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{graf_DP_vzorku.png}
 \caption{Pressure profile along Line A, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:line_a_dp}
 \end{figure}
@@ -3358,14 +3365,14 @@ Figure \ref{fig:pathlines_velocity} shows the velocity pathlines within the poro
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.82\linewidth]{DPxy.jpg}
+\includegraphics[width=0.82\linewidth,keepaspectratio,max width=\linewidth]{DPxy.jpg}
 \caption{Pressure profile in the YZ plane, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:dp_xy}
 \end{figure}
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{pathlines_velocity_2.jpg}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{pathlines_velocity_2.jpg}
 \caption{Velocity pathlines in the porous structure, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:pathlines_velocity}
 \end{figure}
@@ -3376,7 +3383,7 @@ The maximal velocity inside the porous structure reaches up to 2x the inlet velo
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.98\linewidth]{profil_rychlosti_vzorku.png}
+\includegraphics[width=0.98\linewidth,keepaspectratio,max width=\linewidth]{profil_rychlosti_vzorku.png}
 \caption{Velocity profile along the Line A, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:profil_rychlosti}
 \end{figure}
@@ -3439,7 +3446,7 @@ Since the heat transfer coefficient is not uniform across the foam interface and
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.9\linewidth]{mfl_7.png}
+\includegraphics[width=0.9\linewidth,keepaspectratio,max width=\linewidth]{mfl_7.png}
 \caption{Heat transfer coefficient profile on the foam interface, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:flumech_htc_dist}
 \end{figure}
@@ -3448,7 +3455,7 @@ Since the heat transfer coefficient is not uniform across the foam interface and
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.9\linewidth]{mfl_1.png}
+\includegraphics[width=0.9\linewidth,keepaspectratio,max width=\linewidth]{mfl_1.png}
 \caption{Heat transfer coefficient distribution on the WALL\_foam interface, $v_{inlet}=0.26\,\mathrm{m\,s^{-1}}$}
 \label{fig:flumech_alpha_dist}
 \end{figure}
@@ -3591,13 +3598,13 @@ Heat flux value is set as an input parameter, while the convection boundary cond
 \centering
 \begin{subfigure}{0.4\textwidth}
 \centering
-\includegraphics[width=\linewidth]{mfl_6.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{mfl_6.png}
 \caption{Geometry dimensions.}
 \end{subfigure}
 \hfill
 \begin{subfigure}{0.5\textwidth}
 \centering
-\includegraphics[width=\linewidth]{mfl_5.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{mfl_5.png}
 \caption{Boundary conditions.}
 \end{subfigure}
 \caption{ANSYS Mechanical thermal model of solid domain.}
@@ -3622,7 +3629,7 @@ TCC_{\text{contact}} = \frac{\lambda_{\text{Sn97Cu3}}}{t_{\text{soldered}}} = \f
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.8\linewidth]{mfl_4.png}
+\includegraphics[width=0.8\linewidth,keepaspectratio,max width=\linewidth]{mfl_4.png}
 \caption{Contact regions between WALL\_mid and porous structure body.}
 \label{fig:thermal_contact}
 \end{figure}
@@ -3721,15 +3728,15 @@ The resulting temperature profiles are then analyzed to identify trends and vari
 
 \begin{figure}[!htbp]
 \centering
-\begin{subfigure}{0.6\textwidth}
+\begin{subfigure}{0.45\textwidth}
 \centering
-\includegraphics[width=\linewidth]{proudeni_mech34.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{proudeni_mech34.png}
 \caption{Temperature profile.}
 \end{subfigure}
 \hfill
-\begin{subfigure}{0.35\textwidth}
+\begin{subfigure}{0.29\textwidth}
 \centering
-\includegraphics[width=\linewidth]{proudeni_mech35.png}
+\includegraphics[width=\linewidth,keepaspectratio,max width=\linewidth]{proudeni_mech35.png}
 \caption{X coordinate definition.}
 \end{subfigure}
 \caption{Thermal analysis of the porous foam structure.}
@@ -3741,14 +3748,14 @@ The average temperature of each surface is calculated and plotted against the X 
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.85\linewidth, trim=0 0 0 21cm, clip]{mfl_2.png}
+\includegraphics[width=0.70\linewidth, trim=0 0 0 21cm, clip,keepaspectratio,max width=\linewidth]{mfl_2.png}
 \caption{Set of 120 surfaces used for temperature profile extraction.}
 \label{fig:profily_mech_4x}
 \end{figure}
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.9\linewidth, trim=0 12cm 0 0, clip]{proudeni_mech33.png}
+\includegraphics[width=0.75\linewidth, trim=0 12cm 0 0, clip,keepaspectratio,max width=\linewidth]{proudeni_mech33.png}
 \caption{Temperature profile in one of the cross sections.}
 \label{fig:profily_mech_3x}
 \end{figure}
@@ -3827,7 +3834,7 @@ It is important to evaluate the ratio of heat exhausted by each mechanism, as it
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.56\linewidth]{mfl_3.png}
+\includegraphics[width=0.56\linewidth,keepaspectratio,max width=\linewidth]{mfl_3.png}
 \caption{2 convection boundary conditions applied on the foam and the wall surfaces.}
 \label{fig:heat_mech_conv2}
 \end{figure}
@@ -4073,7 +4080,7 @@ The HEFEL loop is illustrated in Figure~\ref{fig:hefel_schematic}. The sample is
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=12cm]{chf_1.png} 
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{chf_1.png} 
   \caption{Porous channel sample (left) and plain channel sample (right) \cite{Smolk2024}.}
   \label{fig:chf_sample}
 \end{figure}
@@ -4085,7 +4092,7 @@ Thermocouples are inserted into the CuCrZr sample body to measure the solid temp
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=12cm]{chf_2.png} 
+  \includegraphics[width=12cm,keepaspectratio,max width=\linewidth]{chf_2.png} 
   \caption{Porous channel sample (left) and plain channel sample (right).}
   \label{fig:chf_vykres}
 \end{figure}
@@ -4098,7 +4105,7 @@ The induction-heating methodology was developed through coupled electromagnetic 
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=13cm]{schema_indukce.jpg}
+  \includegraphics[width=13cm,keepaspectratio,max width=\linewidth]{schema_indukce.jpg}
   \caption{Numerical and experimental induction-heating methodology developed for high-heat-flux testing \mycite{S2023}.}
   \label{fig:indukce}
 \end{figure}
@@ -4114,7 +4121,7 @@ The diameter of the strut is $60~\mu\mathrm{m}$. The properties measured of the 
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=14cm]{chf_4.png}
+    \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{chf_4.png}
     \caption{Mean pore diameter $d_p$ analysis results (left) and WDS analysis (right).}
     \label{fig:pory}
 \end{figure}
@@ -4144,7 +4151,7 @@ Cracks are visible in the solder and may increase the thermal resistance between
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{chf_3.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{chf_3.png}
   \caption{Porous channel material after testing (left) and soldered joint (right).}
   \label{fig:provoz}
 \end{figure}
@@ -4157,7 +4164,7 @@ The contour is shown for a water mass flow rate of 0.5~kg/s (approximately 30~L/
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=10cm]{chf_5.png}
+  \includegraphics[width=10cm,keepaspectratio,max width=\linewidth]{chf_5.png}
   \caption{The pressure drop of the experimental section.}
   \label{fig:chf_graf1}
 \end{figure}
@@ -4166,7 +4173,7 @@ The contour is shown for a water mass flow rate of 0.5~kg/s (approximately 30~L/
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{chf_6.png} 
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{chf_6.png} 
   \caption{Static pressure in the porous channel at 0.5~kg/s water flow.}
   \label{fig:porous1}
 \end{figure}
@@ -4181,9 +4188,9 @@ The porous sample was able to exhaust heat above this limit without a significan
 The experimental measurement of the porous sample was carried out up to 4.7~MW/m$^2$ due to the heating power limitations of the inductive heating source used.
 The absolute CHF of the porous sample was not reached. The experiment therefore demonstrates only that, under the investigated boundary conditions, the porous configuration sustained a higher heat flux than the plain channel before the available heating power became the limiting factor.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=13cm]{chf_8.png}
+  \includegraphics[width=11.5cm,keepaspectratio,max width=\linewidth]{chf_8.png}
   \caption{The heat transfer performance of tested samples.}
   \label{fig:chf_results}
 \end{figure}
@@ -4331,31 +4338,31 @@ The following figures collect the complete set of pressure-drop characteristics 
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{gr_tor1.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor1.png}
   \caption{Resulting pressure-drop characteristics for a tortuosity of 1.}
 \end{figure}
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{gr_tor125.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor125.png}
   \caption{Resulting pressure-drop characteristics for a tortuosity of 1.25.}
 \end{figure}
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{gr_tor15.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor15.png}
   \caption{Resulting pressure-drop characteristics for a tortuosity of 1.5.}
 \end{figure}
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{gr_tor175.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor175.png}
   \caption{Resulting pressure-drop characteristics for a tortuosity of 1.75.}
 \end{figure}
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=14cm]{gr_tor2.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{gr_tor2.png}
   \caption{Resulting pressure-drop characteristics for a tortuosity of 2.}
 \end{figure}
 
@@ -4369,37 +4376,37 @@ The following figures collect the complete set of pressure-drop characteristics 
 
 The following figures collect the measured pressure-drop characteristics for all five sample groups (A--E). Sets A and B are also shown in the main text, and are repeated here for completeness.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=9.6cm]{group_A_pressure_drop_velocity.png}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{group_A_pressure_drop_velocity.png}
   \caption{Pressure drop across the porous zone for sample set A.}
   \label{fig:appendix_foam_A}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=9.6cm]{group_B_pressure_drop_velocity.png}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{group_B_pressure_drop_velocity.png}
   \caption{Pressure drop across the porous zone for sample set B.}
   \label{fig:appendix_foam_B}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=9.6cm]{group_C_pressure_drop_velocity.png}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{group_C_pressure_drop_velocity.png}
   \caption{Pressure drop across the porous zone for sample set C.}
   \label{fig:appendix_foam_C}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=9.6cm]{group_D_pressure_drop_velocity.png}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{group_D_pressure_drop_velocity.png}
   \caption{Pressure drop across the porous zone for sample set D.}
   \label{fig:appendix_foam_D}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=9.6cm]{group_E_pressure_drop_velocity.png}
+  \includegraphics[width=9cm,keepaspectratio,max width=\linewidth]{group_E_pressure_drop_velocity.png}
   \caption{Pressure drop across the porous zone for sample set E.}
   \label{fig:appendix_foam_E}
 \end{figure}
