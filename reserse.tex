@@ -143,16 +143,20 @@ s využitím pórovitých materiálů\par}
 \pagebreak
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}
-This dissertation investigates the hydraulic and thermal behaviour of porous-material cooling channels intended for high-heat-flux applications in nuclear fusion. The work combines parametric computational fluid dynamics (CFD), experimental characterization of real porous materials, geometry-resolved simulations based on micro-computed tomography and a high-heat-flux proof-of-concept experiment. For controlled substitute geometries, correlations are established between porosity, tortuosity, permeability and the Forchheimer coefficient. Measurements on commercial porous materials demonstrate that samples with similar measured porosity can have different pressure losses. Nominal pore counts do not describe the shape or connectivity of the flow passages. The microCT-based numerical model, compared with pressure-drop measurements and thermocouple readings, is used to examine heat spreading and the temperature-decay distance in the porous matrix. In the comparative high-heat-flux experiment, a plain channel reached critical heat flux at approximately 4~MW/m$^2$, whereas the porous channel remained stable up to the applied limit of 4.7~MW/m$^2$. The absolute critical heat flux of the porous channel was not determined. The dissertation thus identifies both the potential of porous cooling structures and the hydraulic, geometrical and manufacturing limitations that must be considered in their design.
+\noindent\textit{\thesistitle}\par\smallskip
+\noindent This dissertation investigates the hydraulic and thermal behaviour of porous-material cooling channels intended for high-heat-flux applications in nuclear fusion. The work combines parametric computational fluid dynamics (CFD), experimental characterization of real porous materials, geometry-resolved simulations based on micro-computed tomography and a high-heat-flux proof-of-concept experiment. For controlled substitute geometries, correlations are established between porosity, tortuosity, permeability and the Forchheimer coefficient. Measurements on commercial porous materials demonstrate that samples with similar measured porosity can have different pressure losses. Nominal pore counts do not describe the shape or connectivity of the flow passages. The microCT-based numerical model, compared with pressure-drop measurements and thermocouple readings, is used to examine heat spreading and the temperature-decay distance in the porous matrix. In the comparative high-heat-flux experiment, a plain channel reached critical heat flux at approximately 4~MW/m$^2$, whereas the porous channel remained stable up to the applied limit of 4.7~MW/m$^2$. The absolute critical heat flux of the porous channel was not determined. The dissertation thus identifies both the potential of porous cooling structures and the hydraulic, geometrical and manufacturing limitations that must be considered in their design.
 
 \noindent\textbf{Keywords:} nuclear fusion; high heat flux; porous media; cooling channels; pressure drop; computational fluid dynamics; critical heat flux.
 
-\bigskip
+\medskip
 \section*{Abstrakt}
 \addcontentsline{toc}{section}{Abstrakt}
-Disertační práce se zabývá hydraulickými a tepelnými vlastnostmi chladicích kanálů s porézními materiály pro aplikace s vysokými tepelnými toky v jaderné fúzi. Výzkum propojuje parametrické CFD výpočty, experimentální charakterizaci skutečných porézních materiálů, simulace proudění v geometrii rekonstruované z dat výpočetní mikrotomografie a ověřovací experiment při vysokém tepelném zatížení. Pro idealizované porézní geometrie byly stanoveny vztahy mezi porozitou, tortuozitou, permeabilitou a Forchheimerovým koeficientem. Vzorky s podobnou naměřenou porozitou vykazovaly rozdílné tlakové ztráty. Pro výběr vložky proto samotná porozita ani jmenovitý počet pórů na palec nestačí. Výpočty byly porovnány s měřením tlakové ztráty a s údaji termočlánků. Z vypočtených teplotních profilů byla stanovena vzdálenost od stěny, na níž teplotní rozdíl mezi pěnou a referenční teplotou vody poklesne o 90~\%. Ve srovnávacím experimentu nastala u hladkého kanálu krize varu přibližně při 4~MW/m$^2$, zatímco porézní kanál zůstal stabilní až do dosaženého tepelného toku 4,7~MW/m$^2$. U porézního kanálu nebylo kritického tepelného toku dosaženo. Práce vymezuje přínosy porézního chlazení i hydraulická, geometrická a výrobní omezení, která je nutné zohlednit při návrhu.
+\begin{otherlanguage}{czech}
+\noindent\textit{Termohydraulické parametry chladicích kanálů s využitím pórovitých materiálů}\par\smallskip
+\noindent Disertační práce se zabývá hydraulickými a tepelnými vlastnostmi chladicích kanálů s porézními materiály pro aplikace s vysokými tepelnými toky v jaderné fúzi. Výzkum propojuje parametrické CFD výpočty, experimentální charakterizaci skutečných porézních materiálů, simulace proudění v geometrii rekonstruované z dat výpočetní mikrotomografie a ověřovací experiment při vysokém tepelném zatížení. Pro idealizované porézní geometrie byly stanoveny vztahy mezi porozitou, tortuozitou, permeabilitou a Forchheimerovým koeficientem. Vzorky s podobnou naměřenou porozitou vykazovaly rozdílné tlakové ztráty. Pro výběr vložky proto samotná porozita ani jmenovitý počet pórů na palec nestačí. Výpočty byly porovnány s měřením tlakové ztráty a s údaji termočlánků. Z vypočtených teplotních profilů byla stanovena vzdálenost od stěny, na níž teplotní rozdíl mezi pěnou a referenční teplotou vody poklesne o 90~\%. Ve srovnávacím experimentu nastala u hladkého kanálu krize varu přibližně při 4~MW/m$^2$, zatímco porézní kanál zůstal stabilní až do dosaženého tepelného toku 4,7~MW/m$^2$. U porézního kanálu nebylo kritického tepelného toku dosaženo. Práce vymezuje přínosy porézního chlazení i hydraulická, geometrická a výrobní omezení, která je nutné zohlednit při návrhu.
 
 \noindent\textbf{Klíčová slova:} jaderná fúze; vysoký tepelný tok; porézní materiály; chladicí kanály; tlaková ztráta; CFD; krize varu.
+\end{otherlanguage}
 
 \pagebreak
 \setcounter{tocdepth}{2}
@@ -2266,8 +2270,7 @@ The corresponding correlation for the Forchheimer coefficient is
 \label{eq:final_forchheimer_correlation}
 \end{equation}
 
-with
-
+with\nopagebreak
 \begin{equation}
 R^{2}_{\log\beta}
 =
@@ -2556,27 +2559,14 @@ the positive tortuosity exponent and negative porosity exponent are consistent
 with the increase in inertial losses caused by more complicated and more
 constricted flow paths.
 
-The principal significance of the obtained correlations lies in the
-exceptionally broad porosity range covered by the parametric study,
-
+The porosity range of the substitute geometries was
 \begin{equation}
-0.043
-\leq
-\varepsilon
-\leq
-0.954.
+0.043 \leq \varepsilon \leq 0.954.
 \label{eq:parametric_porosity_range}
 \end{equation}
+This range includes dense structures as well as open geometries. Most correlations for open-cell metal foams cover only the upper part of this interval.
 
-This interval extends from very dense structures with a small void fraction to
-highly open porous media. Many published correlations are derived and
-validated for a considerably narrower range and frequently for only one
-specific class of porous material. Correlations developed for open-cell metal
-foams, for example, are typically assessed predominantly within the
-high-porosity region.
-
-Despite this broad interval and the substantial geometrical diversity of the
-investigated structures, the power-law correlations achieved
+For the power-law fits over the full interval, the coefficients of determination were
 
 \begin{equation}
 R^{2}_{\log K}
@@ -2588,19 +2578,7 @@ R^{2}_{\log\beta}
 0.9549.
 \end{equation}
 
-The correlations therefore describe not only small variations among
-geometrically similar samples but a heterogeneous set of porous structures
-covering almost the entire practically relevant porosity scale. Exact
-agreement with coefficients reported for an individual material class should
-consequently not be expected. The fitted exponents represent effective
-dependencies across a substantially wider range of structures.
-
-The combination of physically consistent trends, high coefficients of
-determination and an exceptionally broad porosity interval supports the
-conclusion that porosity and tortuosity provide a useful preliminary estimate
-of permeability and the Forchheimer coefficient within this controlled geometry
-family. Transfer to commercial foams requires independent validation, as examined
-in the following chapter.
+The correlations provide a preliminary estimate of $K$ and $\beta$ for the investigated family of substitute geometries. Their application to commercial foams requires independent validation.
 
 
 
@@ -4093,7 +4071,7 @@ Thermocouples are inserted into the CuCrZr sample body to measure the solid temp
 \subsubsection{Heat source and induction-heating methodology}
 The high-heat-flux experiments associated with the doctoral work use electromagnetic induction as the external heat source. The method was selected because it provides contactless heating, allows thermocouples to be installed directly in the test specimen and can deliver a controllable load for repeated laboratory tests. Its main limitation is that the deposited power depends strongly on the electrical and magnetic properties of the heated material and is therefore not intrinsically uniform.
 
-The thermal power deposited in the sample was determined numerically using the coupled ANSYS Maxwell and ANSYS Fluent models described in \mycite{S2023}. The electromagnetic calculation provided the time-averaged volumetric loss density $q'''$ in the conducting parts of the sample. Integration over the sample volume gives the deposited power $P_{\mathrm{dep}}=\int_{V_{\mathrm{s}}}q'''\,\mathrm{d}V$. The spatial distribution of these losses was transferred to ANSYS Fluent as a volumetric heat source. The calculated solid temperatures were compared with the thermocouple readings at the corresponding positions. Figure~\ref{fig:indukce} shows the calculation procedure.
+The thermal power deposited in the sample was determined using the coupled ANSYS Maxwell and ANSYS Fluent models described in \mycite{S2023}. The electromagnetic calculation provided the time-averaged volumetric loss density $q'''$ in the conducting parts of the sample. Integration over the sample volume gives the deposited power $P_{\mathrm{dep}}=\int_{V_{\mathrm{s}}}q'''\,\mathrm{d}V$. The spatial distribution of these losses was transferred to ANSYS Fluent as a volumetric heat source. The calculated solid temperatures were compared with the thermocouple readings at the corresponding positions. Figure~\ref{fig:indukce} shows the calculation procedure.
 
 \begin{figure}[!htbp]
   \centering
@@ -4256,19 +4234,13 @@ At 6~L/min the plain CuCrZr channel showed a sharp temperature rise at approxima
 
 
 \subsection{H1: Hydraulic feasibility of optimized porous structures}
-\textbf{Evaluation: Partially supported; practical hydraulic feasibility was not established for a reactor component.}
-
-The numerical and experimental results show that hydraulic resistance is quantifiable and depends systematically on porosity, tortuosity and real pore morphology. They support the possibility of selecting geometries with more favourable hydraulic characteristics. However, the present work does not establish an optimized practical component or demonstrate that its additional pumping power is acceptable under reactor operating conditions. The geometry-dependence of the pressure loss is therefore supported, whereas the broader engineering claim that hydraulic resistance does not constitute a fundamental limitation remains unverified by the available results.
+The results partly support H1. The pressure drop depends on the geometry of the flow passages and can be reduced by a suitable choice of the porous structure. Whether the additional pumping power is acceptable for a reactor component remains to be demonstrated.
 
 \subsection{H2: Prediction from microstructural characteristics}
-\textbf{Evaluation: Not confirmed in its original general form.}
-
-For the controlled substitute geometries, porosity and tortuosity were quantitatively related to hydraulic parameters. For the real porous materials, however, the descriptors available from conventional characterization, specifically measured porosity and mean equivalent pore diameter, did not uniquely determine the measured hydraulic response. For example, the pore-diameter trend observed for the metallic samples did not extend to the ceramic and polymer groups. A prediction before flow testing was therefore not established for the commercial samples.
+H2 was confirmed only for the substitute geometries. For commercial samples, the measured porosity and mean equivalent pore diameter did not uniquely determine the pressure drop. The dependence on pore diameter observed for the metallic samples did not extend to the ceramic and polymer samples.
 
 \subsection{H3: Increase in the critical heat-flux margin}
-\textbf{Evaluation: Supported by the comparative proof of concept, but not quantified as an absolute CHF enhancement factor.}
-
-The plain channel reached CHF at approximately 4~MW/m$^2$, whereas the porous sample remained stable at 4.7~MW/m$^2$. The experiment therefore supports the hypothesis that the porous configuration can extend the operating margin before boiling crisis under the investigated conditions. Because the heating-power limit was reached before CHF occurred in the porous sample, the absolute porous-channel CHF and the exact enhancement factor were not determined.
+At 6~L/min the plain channel reached CHF at approximately 4~MW/m$^2$, whereas the porous sample remained stable at 4.7~MW/m$^2$. This supports H3 under the conditions tested. The heater reached its power limit before the onset of boiling crisis in the porous sample, so the exact increase in CHF could not be determined.
 
 
 
