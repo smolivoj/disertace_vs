@@ -1602,16 +1602,10 @@ The results validate the use of µ-CT coupled with CFD for accurately simulating
 
 \clearpage
 \part{Numerical and Experimental Investigation}
-This part presents the original research carried out within the framework of the doctoral project. The work combines numerical simulations and experimental measurements to investigate the hydraulic and thermal behaviour of porous-material-based cooling channels intended for high-heat-flux applications in magnetic-confinement fusion devices.
+The numerical and experimental work presented in this part concerns the cooling of components exposed to high heat fluxes in fusion devices. Chapter~8 describes the preliminary boiling studies. Chapters~9 and~10 deal with the hydraulic characteristics of substitute geometries and commercial porous materials, respectively. Chapter~11 examines flow and heat transfer in a copper foam reconstructed from microCT data. In Chapter~12, the porous channel is compared with a plain channel under high heat flux.
 
-The research is arranged in the same order as the underlying methodology. Chapter~8 summarizes preliminary numerical and experimental work that established methods subsequently used in the main programme. Chapter~9 then uses controlled substitute geometries to quantify the influence of porosity and tortuosity and to assess the accuracy of computational fluid dynamics (CFD) for pore-resolved flow. Chapter~10 provides the corresponding experimental characterization and hydraulic measurements of real porous samples in the TEALC facility. Chapter~11 increases the geometrical fidelity by analysing microCT-reconstructed porous structures, with surface heat-transfer coefficients transferred from the flow calculation to the solid thermal model. Finally, Chapter~12 presents the high-heat-flux proof-of-concept experiment and the comparison between a plain channel and a porous insert.
-
-This sequence separates preliminary method development from the main porous-channel investigation and follows the logic numerical model $\rightarrow$ experimental validation $\rightarrow$ realistic geometry $\rightarrow$ high-heat-flux demonstration.
-
-
-\clearpage
 \section{Basic Research}
-The preliminary work performed before the main porous-channel programme established two methods used later in the dissertation. First, numerical modelling of a hypervapotron was used to assess the treatment of subcooled boiling under fusion-relevant high heat fluxes. Second, a dedicated induction-heated experiment was used to reproduce the characteristic boiling regimes represented by the Nukiyama curve through the Leidenfrost effect. These studies are summarized here because they provide methodological background for the subsequent porous-channel research.
+The preliminary work consisted of a numerical study of subcooled boiling in a hypervapotron and an experiment with water droplets on an induction-heated surface. The latter was used to identify the characteristic regions of the Nukiyama boiling curve.
 
 
 \subsection{Numerical research of the hypervapotron}
@@ -1622,7 +1616,7 @@ Numerical simulation of subcooled boiling is computationally demanding. The volu
 
 
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \begin{minipage}{0.45\textwidth}
       \centering
@@ -1641,8 +1635,8 @@ The resulting vapour volume fraction in the fluid domain (left) and the correspo
 There is only a limited number of available experimental data (operating in the first wall cooling relevant range of conditions) to validate the numerical models.
 Figure \ref{fig:hypervapotron4} shows the comparison of various CFD solvers for the same case of hypervapotron subcooled boiling at variable heat flux conditions and the experimental data for validation.
 In the ANSYS Fluent 23.1 calculation the increase in vapour volume fraction near the heated wall was accompanied by a rapid rise in wall temperature, indicating the onset of the boiling crisis.
-\begin{figure}[!htbp]
-  \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{hypervapo_vysledky.png}
+\begin{figure}[H]
+  \includegraphics[width=13.5cm,keepaspectratio,max width=\linewidth]{hypervapo_vysledky.png}
   \centering
   \caption{ Experimental and numerical results, variable heat flux, inlet water: 50~$^\circ$C, 6~bar, 4~m/s \cite{Smolk2023}. Experimental validation data taken from Ciric \cite{Ciric}.}
   \label{fig:hypervapotron4}
@@ -1656,8 +1650,8 @@ In the ANSYS Fluent 23.1 calculation the increase in vapour volume fraction near
 An experimental study was performed to observe and describe if the Nukiyama curve (defined for the pool boiling) is also present in the case of a single drop boiling on a hot surface - the Leidenfrost effect.
 Figure \ref{fig:leid1} shows the similar presence of the insulating vapour layer in both the Leidenfrost effect (a) and the boiling crisis (b) \cite{LEIDENFROST19661153}.
 
-\begin{figure}[!htbp]
-  \includegraphics[width=8cm,keepaspectratio,max width=\linewidth]{porovnani_kapky.png}
+\begin{figure}[H]
+  \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{porovnani_kapky.png}
   \centering
   \caption{a) the Leidenfrost effect b) boiling crisis in cooling channel \cite{Smolik2025} }
   \label{fig:leid1}
@@ -1678,7 +1672,7 @@ In order to simplify the calculation method, the droplet shape was simplified to
 Those simplifications can be implemented, since the overall shape of the resulting boiling curve is the research focus, not the absolute values.
 
 \begin{figure}[H]
-  \includegraphics[width=10.0cm,keepaspectratio,max width=\linewidth]{nukiyama_vlastni.png}
+  \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{nukiyama_vlastni.png}
   \centering
   \caption{Nukiyama boiling curve observed on the Leidenfrost effect \cite{Smolik2025}.}
   \label{fig:leid3}
@@ -4231,13 +4225,12 @@ A practical application is a short porous insert beneath the region of peak surf
 
 \clearpage
 \part{Bibliography}
-\printbibliography[filter=otherrefs,title={References},resetnumbers=true]
-\pagebreak
-
 \AtNextBibliography{\defcounter{maxnames}{99}\defcounter{minnames}{99}}
 \printbibliography[filter=mypubs,title={Publications of the Author},resetnumbers=true]
+\clearpage
+\printbibliography[filter=otherrefs,title={References},resetnumbers=true]
 
-\pagebreak
+\clearpage
 \listoffigures
 \listoftables
 
