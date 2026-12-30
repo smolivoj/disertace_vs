@@ -345,10 +345,10 @@ Binding energy can also be seen as the energy required to break a nucleus into i
 \label{eq:einstein}
 \end{equation}
 
-\noindent The value of binding energy varies based on the nucleus's composition and differs across isotopes. 
-For example, the iron isotope \( ^{56}Fe \) achieves a peak value of 8.79 MeV per nucleon. 
-Isotopes with fewer nucleons than \( ^{56}Fe \) can release energy through nuclear fusion, while those with more nucleons can release energy via fission. 
-The isotopes most favourable for practical fusion reactions are the lightest nuclei near hydrogen \( ^1H \) (1 proton), which has zero binding energy. The energy outcome of any fusion reaction can be calculated as the difference between the binding energies of the reactants and their products. 
+\noindent The binding energy per nucleon reaches its maximum for \(^{62}\mathrm{Ni}\), close to the value for \(^{56}\mathrm{Fe}\).\footnote{M.~P. Fewell, The atomic nuclide with the highest mean binding energy, \textit{Am. J. Phys.} 63 (1995), 653--658. \href{https://doi.org/10.1119/1.17828}{doi:10.1119/1.17828}.} For a given reaction the energy released is the difference between the total binding energy of the products and that of the reactants. Fusion of light nuclei and fission of heavy nuclei can therefore both release energy. The mass number alone does not determine the energy balance of a particular reaction.
+
+
+
 The deuterium--tritium (D--T) reaction is the principal reaction considered for the first generation of fusion power reactors, as represented by the following equation (\ref{eq:dt}).
 There is a wide range of fusion reactions available for energetic utilization. 
 Fusion reactions can be distinguished according to whether neutrons are produced among the reaction products. 
@@ -504,10 +504,10 @@ In the case of a stellarator design, number of degrees of freedom is typically m
 The elementary quantities are: major radius $R$, minor radius $a$, aspect ratio $A$, elongation $\kappa$, safety factor $q$ and the rotational transform $\iota$.
 
 \begin{equation}
-  a = \sqrt{\dfrac{V}{2 \cdot \pi^2 \cdot R}} \; \; \; \; \; \; \; \; \; \kappa=\dfrac{\Delta Z}{\Delta R} \; \; \; \; \; \; \; \; \; \iota = \dfrac{B \cdot \nabla \theta }{B \cdot \nabla \zeta}  \; \; \; \; \; \; \; \; \; q=\dfrac{2 \pi}{\iota}
+  a = \sqrt{\dfrac{V}{2 \cdot \pi^2 \cdot R}} \; \; \; \; \; \; \; \; \; \kappa=\dfrac{\Delta Z}{\Delta R} \; \; \; \; \; \; \; \; \; \iota = \dfrac{\mathbf{B} \cdot \nabla \theta }{\mathbf{B} \cdot \nabla \zeta}  \; \; \; \; \; \; \; \; \; q=\dfrac{1}{\iota}
 \end{equation}
 
-\noindent The rotational transform $\iota$ describes the poloidal advance of a field line per toroidal turn and is used to characterize magnetic surfaces in both tokamaks and stellarators. In a tokamak, a substantial part of the poloidal field is produced by the plasma current, whereas in a stellarator the transform is produced predominantly by external coils. For irrational values of the transform, field lines densely cover nested magnetic surfaces. At rational surfaces, resonant perturbations can form magnetic islands, as illustrated in Figure~\ref{fig:ruzne_tvary_vrstev}. In the confined plasma of a tokamak such islands are generally undesirable because they degrade energy confinement and, if sufficiently large, can contribute to loss of plasma stability. In optimized stellarators, by contrast, edge islands can be deliberately used to form an island divertor and thereby control particle and heat exhaust; this concept was demonstrated on Wendelstein~7-AS and is employed on Wendelstein~7-X \cite{Chen2011,Barton2015,Wang2020}.
+\noindent The rotational transform $\iota$ describes the number of poloidal turns per toroidal turn of a magnetic field line in straight-field-line coordinates and is used to characterize magnetic surfaces in both tokamaks and stellarators. In a tokamak, a substantial part of the poloidal field is produced by the plasma current, whereas in a stellarator the transform is produced predominantly by external coils. For irrational values of the transform, field lines densely cover nested magnetic surfaces. At rational surfaces, resonant perturbations can form magnetic islands, as illustrated in Figure~\ref{fig:ruzne_tvary_vrstev}. In the confined plasma of a tokamak such islands are generally undesirable because they degrade energy confinement and, if sufficiently large, can contribute to loss of plasma stability. In optimized stellarators, by contrast, edge islands can be deliberately used to form an island divertor and thereby control particle and heat exhaust; this concept was demonstrated on Wendelstein~7-AS and is employed on Wendelstein~7-X \cite{Chen2011,Barton2015,Wang2020}.
 
 \begin{figure}[!htbp]
   \centering
@@ -622,9 +622,9 @@ Healias is a design study for an upgraded five-periodic stellarator, performed a
 \end{figure}
 
 
-\subsubsection{Compass-U}
+\subsubsection{COMPASS-U}
 Research tokamak COMPASS-U is a new European fusion research facility under construction at the Institute of Plasma Physics of the Czech Academy of Sciences in Prague, Czech Republic.
-It is a major upgrade of the previous COMPASS tokamak, which was operational from 2000 to 2016.
+It is a major upgrade of the COMPASS tokamak. The first plasma in COMPASS in Prague was obtained on 9~December 2008 and the last experimental discharge took place on 20~August 2021.\footnote{Institute of Plasma Physics, Czech Academy of Sciences, \href{https://www.ipp.cas.cz/vedecka_struktura_ufp/tokamak/COMPASS/historie/}{COMPASS history}.}
 
 
 COMPASS-U will be a high magnetic field device with plasma geometries that are currently lacking in the European fusion program and globally, particularly after the shutdown of Alcator C-MOD. 
@@ -682,7 +682,7 @@ Commonwealth Fusion Systems (CFS), founded as a spin-out from the Massachusetts 
 Renaissance Fusion is promising a new approach to fusion technology with innovations that simplify traditional designs while increasing efficiency. A key advancement lies in the use of simple coil surfaces to generate the complex 3D magnetic fields required for stellarators. Instead of intricate, hard-to-manufacture coils, Renaissance Fusion uses 1D or 2D coils, often placed on cylindrical surfaces, to create the necessary magnetic fields. This design decouples the engineering from the physics, making construction easier and more scalable.
 
 
-\noindent The company also focuses on the use of high-temperature superconductors (HTS) to generate the strong magnetic fields needed for effective plasma confinement. Traditional HTS manufacturing involves complex steps like producing tapes or cables, but Renaissance Fusion skips these steps, directly depositing and patterning HTS on large surfaces. This approach could make HTS more cost-effective, which is crucial for compact fusion reactors. A 4x increase in magnetic field strength reduces the reactor size by 256x, allowing for smaller, more efficient fusion devices.
+\noindent The company also focuses on the use of high-temperature superconductors (HTS) to generate the strong magnetic fields needed for effective plasma confinement. Traditional HTS manufacturing involves complex steps like producing tapes or cables, but Renaissance Fusion skips these steps, directly depositing and patterning HTS on large surfaces. This approach could make HTS more cost-effective, which is crucial for compact fusion reactors. At a given plasma temperature, composition and ratio of plasma pressure to magnetic pressure, the fusion power density scales approximately with $B^4$. The reduction in reactor dimensions is limited, among other factors, by the space required for the coils and their supporting structure. The magnetic pressure acting on the structure increases as $B^2/(2\mu_0)$.
 Another innovation is the use of thick, flowing liquid lithium walls to manage neutron energy and heat in the reactor. These walls absorb 99.99~\% of neutron energy, preventing damage to solid materials and reducing radioactive contamination. The liquid also acts as a coolant, transferring heat to turbines for electricity generation, and it aids in tritium breeding, which is necessary for fuel production. With these innovations, Renaissance Fusion is addressing key challenges in fusion energy, aiming to make reactors smaller, cheaper, and more efficient.
 \begin{figure}[!htbp]
   \includegraphics[width=14cm,keepaspectratio,max width=\linewidth]{RF.png}
@@ -884,7 +884,7 @@ Figure \ref{fig:nbi_port} shows the interaction of NBI beam with port of its ori
 
 \noindent The NBI load to heat shield surface can be calculated by particle simulations such as BEAMS3D, an example of heat load profile and magnitude created by NBI beam shot in an empty vessel is shown in Figure \ref{fig:nbi_dump}.
 Two NBI sources (S3 and S4) with a power of 1.8~MW per source create a beam dump area with an average load around 12~MW/m$^2$ on targeted tiles.
-Circa Approximately 3.1~MW of the total 3.6~MW is deposited to the beam dump area, the remaining fraction of heating power is deposited on the NBI port itself.
+Approximately 3.1~MW of the total 3.6~MW is deposited to the beam dump area, the remaining fraction of heating power is deposited on the NBI port itself.
 Beam dump area heat shields are under the highest heat load in the device.
 ECRH heating source also creates an area of increased heat flux on the first wall, a specially designed ECRH reflector tiles are installed on W7-X for this purpose \cite{olive-leriche2024}.
 
@@ -1488,22 +1488,22 @@ Momentum equation:
 where $\rho$ is the fluid density, $u$ is the velocity vector, $p$ is the static pressure, $\tau$ is the viscous stress tensor and $f$ represents body forces per unit mass.
 
 
-Darcy-Forchheimer equation:
+For flow in the positive $x$ direction, the Darcy--Forchheimer equation can be written as
 
 \begin{equation}
-    \nabla p = \left( \dfrac{\mu}{K}  + \rho \dfrac{c}{\sqrt{K}} U   \right)U
+    -\dfrac{\mathrm{d}p}{\mathrm{d}x} = \left( \dfrac{\mu}{K}  + \rho \dfrac{c}{\sqrt{K}} U   \right)U
 \label{eq:DF}
 \end{equation}
-Here, $\mu$ is the dynamic viscosity, $K$ is the intrinsic permeability, $c$ is the Forchheimer coefficient and $U$ is the superficial velocity. The first term represents viscous Darcy resistance and the second term accounts for inertial losses.
+Here, $\mu$ is the dynamic viscosity, $K$ is the intrinsic permeability, $c$ is the dimensionless Forchheimer coefficient and $U$ is the superficial velocity. The first term represents viscous Darcy resistance and the second term accounts for inertial losses. In the notation used for the pressure-drop measurements, $\beta=c/\sqrt{K}$ has the unit $\mathrm{m^{-1}}$.
 
-Permeability \cite{Yang2021}\cite{Calmidi}:
+The correlation proposed by Yang et al.~\cite{Yang2021} for the permeability of open-cell metal foams is
 
 \begin{equation}
-    K = d_p^2 \cdot 0.00747(1-\epsilon)^{-0.2329} \left(\dfrac{d_f}{d_p}\right)^{-0.00249}
+    K = d_p^2 \cdot 0.00747(1-\epsilon)^{-0.2329} \left(\dfrac{d_f}{d_p}\right)^{0.00249}
     \label{eq:DF2}
 \end{equation}
 
-Forchheimer coefficient \cite{Yang2021}\cite{Calmidi}:
+The corresponding expression for the Forchheimer coefficient is \cite{Yang2021,Calmidi}
 \begin{equation}
     c = 0.00212(1-\epsilon)^{-0.132} \left(\dfrac{d_f}{d_p}\right)^{-1.63}
     \label{eq:DF3}
@@ -1614,9 +1614,9 @@ The preliminary work performed before the main porous-channel programme establis
 Subcooled boiling represents a challenging task for both experimental and numerical studies.
 From the experimental point of view, the hypervapotron effect is reached only at high heat fluxes and the examination of long sections of the channel is needed to observe the fully developed hypervapotron effect, thus a heating source with high power output is needed.
 Researchers usually decrease the operating pressure of cooling water, or substitute the cooling medium to one with the boiling temperature significantly lower than water to observe the hypervapotron effect on lower range of heat fluxes.
-The numerical simulations of the subcooled boiling regime are a very challenging task for the recent computational resources.
-In general, the boiling regime can be simulated by two different approaches: a VOF (volume of fluid) model considering two phases (liquid water and vapour), assigning each mesh cell a certain value of volume fraction of those two phases.
-Another approach is the Eulerian model, simulating each vapour bubble as a separate domain. 
+Numerical simulation of subcooled boiling is computationally demanding. The volume of fluid (VOF) model uses the volume fraction to track the interface between water and vapour. The Eulerian two-fluid model describes liquid water and vapour as interpenetrating phases. Separate momentum equations are solved for the two phases and the transfer of mass, momentum and energy between them is modelled. Individual bubble interfaces are not resolved.
+
+
 
 \begin{figure}[!htbp]
   \centering
@@ -1636,7 +1636,7 @@ Another approach is the Eulerian model, simulating each vapour bubble as a separ
 The resulting vapour volume fraction in the fluid domain (left) and the corresponding CuCrZr solid-temperature profile (right) are shown.
 There is only a limited number of available experimental data (operating in the first wall cooling relevant range of conditions) to validate the numerical models.
 Figure \ref{fig:hypervapotron4} shows the comparison of various CFD solvers for the same case of hypervapotron subcooled boiling at variable heat flux conditions and the experimental data for validation.
-The latest calculation performed in ANSYS Fluent 23.1 successfully simulated how the vapour bubbles join to create a continuous layer of vapour, insulating the incoming heat flux and resulting in the boiling crisis (the critical heat flux, CHF).
+In the ANSYS Fluent 23.1 calculation the increase in vapour volume fraction near the heated wall was accompanied by a rapid rise in wall temperature, indicating the onset of the boiling crisis.
 \begin{figure}[!htbp]
   \includegraphics[width=11cm,keepaspectratio,max width=\linewidth]{hypervapo_vysledky.png}
   \centering
@@ -2059,10 +2059,10 @@ with a very low void fraction to highly open porous media. Consequently, a
 logarithmic representation of the hydraulic parameters was used in the
 subsequent regression analysis.
 
-The complete graphical results obtained for all evaluated tortuosity
-definitions are provided in Appendix~\ref{app:substitute-results}. The discussion in the present section
-is focused on the tortuosity definition that produced the most representative
-correlation with the hydraulic parameters.
+Appendix~\ref{app:substitute-results} shows the pressure-drop curves for all five values of tortuosity. The same geometrical definition of tortuosity is used throughout the following analysis.
+
+
+
 
 \subsubsection{Three-dimensional representation of the parametric results}
 \label{sec:parametric_3d_results}
@@ -2170,7 +2170,23 @@ coefficient, more tortuous and less porous geometries also promote stronger
 local acceleration, deceleration, changes in flow direction and flow
 separation. These mechanisms increase the nonlinear inertial contribution to
 the pressure loss.
+Figures~\ref{fig:gr_perm_3d_fit} and~\ref{fig:gr_forch_3d_fit} show the two regression planes. For these exponential correlations the coefficients of determination in logarithmic coordinates are 0.8821 for permeability and 0.9466 for the Forchheimer coefficient.
 
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{perm_FIT.png}
+    \caption{Permeability of the substitute geometries and the fitted plane in $\log_{10}(K/\mathrm{m^2})$ coordinates, $R^2=0.8821$.}
+    \label{fig:gr_perm_3d_fit}
+\end{figure}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{forch_fit.png}
+    \caption{Forchheimer coefficient of the substitute geometries and the fitted plane in $\log_{10}(\beta/\mathrm{m^{-1}})$ coordinates, $R^2=0.9466$.}
+    \label{fig:gr_forch_3d_fit}
+\end{figure}
+
+\FloatBarrier
 \subsubsection{Power-law correlations}
 \label{sec:parametric_power_law_correlations}
 
@@ -2211,28 +2227,6 @@ Equations~\eqref{eq:permeability_logarithmic_plane}
 and~\eqref{eq:forchheimer_logarithmic_plane}. The power-law equations result
 from a separate regression in which $\log_{10}(\tau)$ and
 $\log_{10}(\varepsilon)$ were used as explanatory variables.
-
-The fitted surfaces and the corresponding power-law equations are presented
-in Figures~\ref{fig:gr_perm_3d_fit} and~\ref{fig:gr_forch_3d_fit}.
-
-
-
-\begin{figure}[!htbp]
-    \centering
-    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{perm_FIT.png}
-    \caption{Power-law fit of permeability as a function of porosity and
-    tortuosity.}
-    \label{fig:gr_perm_3d_fit}
-\end{figure}
-
-\begin{figure}[!htbp]
-    \centering
-    \includegraphics[width=12.2cm,keepaspectratio,max width=\linewidth]{forch_fit.png}
-    \caption{Power-law fit of the Forchheimer coefficient as a function of
-    porosity and tortuosity.}
-    \label{fig:gr_forch_3d_fit}
-\end{figure}
-
 
 
 The resulting permeability correlation is
@@ -2486,9 +2480,9 @@ and method used for determining tortuosity must also remain consistent, because
 different geometrical, hydraulic and diffusive definitions of tortuosity may
 produce different numerical values.
 
-The complete results obtained using all evaluated tortuosity definitions,
-including the corresponding graphical comparisons and regression results, are
-provided in Appendix~\ref{app:substitute-results}.
+The two sets of regression coefficients and the corresponding values of $R^2$ are compared in Appendix~\ref{app:substitute-results}.
+
+
 
 Other microstructural parameters could potentially improve the predictive
 accuracy. These include characteristic pore diameter, pore-throat diameter,
@@ -2497,12 +2491,8 @@ and anisotropy. However, the main purpose of the present correlations is to
 determine whether parameters accessible from optical image analysis can be
 used to estimate hydraulic behaviour before direct testing.
 
-From this perspective, the obtained results are promising. Porosity and
-tortuosity alone provide coefficients of determination exceeding $0.95$ in
-logarithmic space for both permeability and the Forchheimer coefficient. The
-correlations may therefore serve as a first engineering estimate of the
-hydraulic characteristics of an unknown porous sample based on its observed
-microstructure.
+For the substitute geometries the power-law fits account for more than 95~\% of the variation in each logarithmic hydraulic parameter. Their applicability to commercial foams is examined in the following chapter.
+
 
 \subsubsection{Parametric study conclusion}
 \label{sec:parametric_study_conclusion}
@@ -2586,7 +2576,7 @@ foams, for example, are typically assessed predominantly within the
 high-porosity region.
 
 Despite this broad interval and the substantial geometrical diversity of the
-investigated structures, the proposed correlations achieved
+investigated structures, the power-law correlations achieved
 
 \begin{equation}
 R^{2}_{\log K}
@@ -3289,7 +3279,7 @@ Based on this observation, the pressure drop between inlet and outlet divided by
 
 In order to validate the numerical model, the pressure drop across the porous structure is compared with previously published experimental data \cite{Smolk2024}.
 Figure \ref{fig:line_a_dp_validation} shows the comparison of pressure drop per unit length ($\Delta p/L$) between the numerical and experimental results.
-The model underpredicts the pressure drop at every non-zero velocity for which both data sets are available. At 0.651~m/s the measured and predicted values are 1000 and 770~kPa/m, respectively. At 1.302~m/s they are 3166 and 2420~kPa/m.
+The model underpredicts the pressure drop at every non-zero velocity for which both data sets are available. At 0.651~m/s the measured and predicted values are 1000 and 770~kPa/m, respectively. At 1.302~m/s they are 3166 and 2420~kPa/m. The corresponding differences are 23.0 and 23.6~\% of the measured pressure drops. The agreement is qualitative.
 
 \begin{figure}[!htbp]
 \begin{center} % aby byl celý graf na střed strany
@@ -3639,9 +3629,11 @@ TCC_{\text{contact}} = \frac{\lambda_{\text{Sn97Cu3}}}{t_{\text{soldered}}} = \f
 
 Figure \ref{fig:validate_thermal_model_x} shows the comparison of thermocouple measurements from the experimental setup with the numerical results obtained from the numerical model.
 Resulting temperature was evaluated as the average temperature on the surface where the heat load is applied (bottom surface in Figure \ref{fig:thermal_model_domain}(b)).
-The thickness of the solid wall is 2 mm, which corresponds to the position of the thermocouples in the experimental setup.
-At the lowest applied heat flux the area-averaged prediction is 76.8~$^\circ$C and thermocouple A reads 91~$^\circ$C. At the highest load the corresponding temperatures are 172 and 160~$^\circ$C.
-The model reproduces the rise in temperature with heat flux. The difference includes the comparison of a surface average with a local measurement.
+Thermocouple A is located in the solid wall, 2~mm below the cooled surface. At the lowest heat flux the calculated surface average is 76.8~$^\circ$C and the measured temperature is 91~$^\circ$C. At 1.5~MW/m$^2$ the corresponding values are 172 and 160~$^\circ$C.
+
+The reading of 160~$^\circ$C is the temperature of the metal at the thermocouple position. Heat conduction through the wall causes a temperature drop between this position and the wetted surface. Local boiling may occur even when the bulk water is subcooled. The thermocouple reading alone gives neither the wall superheat relative to the saturation temperature at the local pressure nor direct evidence of vapour formation. It therefore neither confirms nor excludes local boiling. The thermal model uses prescribed heat transfer coefficients and does not predict the onset of boiling.
+
+
 
 \begin{figure}[!htbp]
 \begin{center} % aby byl celý graf na střed strany
@@ -4101,7 +4093,7 @@ Thermocouples are inserted into the CuCrZr sample body to measure the solid temp
 \subsubsection{Heat source and induction-heating methodology}
 The high-heat-flux experiments associated with the doctoral work use electromagnetic induction as the external heat source. The method was selected because it provides contactless heating, allows thermocouples to be installed directly in the test specimen and can deliver a controllable load for repeated laboratory tests. Its main limitation is that the deposited power depends strongly on the electrical and magnetic properties of the heated material and is therefore not intrinsically uniform.
 
-The induction-heating methodology was developed through coupled electromagnetic and thermal-flow simulations and subsequent experimental validation. Because CuCrZr couples only weakly to the induction field, ferromagnetic steel sheets were added to the heated body to increase power deposition. The numerical workflow used ANSYS Maxwell to calculate electromagnetic losses and transferred the resulting volumetric heat source to the thermal/CFD model. Temperatures measured inside the specimen were then used to verify the predicted thermal response \mycite{S2023}. Figure~\ref{fig:indukce} summarizes the developed numerical and experimental workflow.
+The thermal power deposited in the sample was determined numerically using the coupled ANSYS Maxwell and ANSYS Fluent models described in \mycite{S2023}. The electromagnetic calculation provided the time-averaged volumetric loss density $q'''$ in the conducting parts of the sample. Integration over the sample volume gives the deposited power $P_{\mathrm{dep}}=\int_{V_{\mathrm{s}}}q'''\,\mathrm{d}V$. The spatial distribution of these losses was transferred to ANSYS Fluent as a volumetric heat source. The calculated solid temperatures were compared with the thermocouple readings at the corresponding positions. Figure~\ref{fig:indukce} shows the calculation procedure.
 
 \begin{figure}[!htbp]
   \centering
@@ -4110,7 +4102,7 @@ The induction-heating methodology was developed through coupled electromagnetic 
   \label{fig:indukce}
 \end{figure}
 
-The porous-copper and plain-channel comparison used this heating principle \mycite{Smolk2024}. The validation of the heating method in the earlier study and the limiting heat flux measured in the present comparison are separate experimental results.
+For the plain and porous samples the applied heat flux is expressed as the deposited thermal power per unit heated area, $q''=P_{\mathrm{dep}}/A_{\mathrm{h}}$ \mycite{Smolk2024}. The electrical input power of the induction heater cannot be used directly in this expression.
 
 
 \subsubsection{Material analysis}
@@ -4157,7 +4149,7 @@ Cracks are visible in the solder and may increase the thermal resistance between
 \end{figure}
 
 Figure \ref{fig:chf_graf1} shows the experimental and numerical results of the pressure drop in the test section.
-The numerical results match the experimental measurements for both samples.
+The numerical results reproduce the increase in pressure drop with flow rate for both samples.
 The porous sample has a significantly higher pressure drop compared to the plain channel.
 Figure \ref{fig:porous1} shows the static pressure contour of the porous channel sample.
 The contour is shown for a water mass flow rate of 0.5~kg/s (approximately 30~L/min).
@@ -4218,7 +4210,7 @@ At 6~L/min the plain CuCrZr channel showed a sharp temperature rise at approxima
 
 
 
-\section{Research objectives}
+\section{Assessment of the research objectives and hypotheses}
 
 \subsection{Objective 1: Numerical modelling and validation}
 \textbf{Status: Fulfilled within the investigated geometries and operating range.}
@@ -4262,10 +4254,6 @@ At 6~L/min the plain CuCrZr channel showed a sharp temperature rise at approxima
     \item Final component assessment should combine hydraulic characterization, validated CFD and high-heat-flux testing rather than relying on one morphology descriptor or one porous-medium correlation.
 \end{itemize}
 
-
-
-\clearpage
-\section{Evaluation of the research hypotheses}
 
 \subsection{H1: Hydraulic feasibility of optimized porous structures}
 \textbf{Evaluation: Partially supported; practical hydraulic feasibility was not established for a reactor component.}
@@ -4334,7 +4322,22 @@ A practical application is a short porous insert beneath the region of peak surf
 \section{Pressure-drop characteristics of substitute geometries}
 \label{app:substitute-results}
 
-The following figures collect the complete set of pressure-drop characteristics for the five simulated tortuosity levels. Their trends, validation and correlations are discussed in the substitute-geometry chapter. No additional computations were performed for this appendix.
+Each diagram gives the pressure drop for the seven porosities listed in Table~\ref{tab:porosity_tortuosity_samples} at a fixed tortuosity. For each of the 35 geometries, the linear and quadratic terms of $\Delta p/L=a u+b u^2$ give $K=\mu/a$ and $\beta=b/\rho$, respectively. The two regressions use the same hydraulic parameters and different representations of the geometrical variables.
+
+\begin{center}
+\small
+\begin{tabular}{llrrrr}
+\hline
+Correlation & Response $y$ & $a_0$ & $a_1$ & $a_2$ & $R^2$ \\
+\hline
+Exponential & $\log_{10}(K/\mathrm{m^2})$ & $-8.734$ & $-0.897$ & $4.200$ & 0.8821\\
+ & $\log_{10}(\beta/\mathrm{m^{-1}})$ & $4.495$ & $0.488$ & $-3.749$ & 0.9466\\
+Power law & $\log_{10}(K/\mathrm{m^2})$ & $\log_{10}(9.439\times10^{-7})$ & $-3.091$ & $3.143$ & 0.9531\\
+ & $\log_{10}(\beta/\mathrm{m^{-1}})$ & $\log_{10}(68.01)$ & $1.661$ & $-2.709$ & 0.9549\\
+\hline
+\end{tabular}
+\end{center}
+In the expression $y=a_0+a_1 x_1+a_2 x_2$, the exponential fit uses $x_1=\tau$ and $x_2=\varepsilon$. The power law uses $x_1=\log_{10}\tau$ and $x_2=\log_{10}\varepsilon$. Both $\tau$ and $\varepsilon$ are dimensionless and porosity is entered as a fraction. The values of $R^2$ refer to the logarithmic response in each row.
 
 \begin{figure}[!htbp]
   \centering
